@@ -1,0 +1,9 @@
+body { background: #f4f7fb; font-family: "Inter", sans-serif; color: #333; }
+h1 { font-weight: 600; color: #2c3e50; }
+.card { border-radius: 12px; border: none; box-shadow: 0 6px 18px rgba(0,0,0,0.08); background: #fff; }
+.btn-primary { background: linear-gradient(135deg,#007bff,#0056b3); border:none; border-radius:8px; font-weight:500; transition: 0.2s; }
+.btn-primary:hover { transform:translateY(-2px); box-shadow:0 6px 15px rgba(0,91,187,0.4); }
+.btn-secondary { border-radius:8px; background:#6c757d; border:none; }
+.btn-secondary:hover { background:#5a6268; }
+input[type="file"].form-control { border-radius:8px; padding:10px; }
+.alert { border-radius:8px; font-weight:500; }

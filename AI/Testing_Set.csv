@@ -1,0 +1,1590 @@
+name,credit_card,email,url,phone,address,company,ssn,text,True Predictions
+Ann Alvarado,"Diners Club / Carte Blanche
+Dylan Lewis
+30317459536308 10/31
+CVC: 512
+",riveracaitlin@example.net,https://miller.net/,+31 8952558357,"169 Allison Gateway
+Karabury, IN 40246","Cummings, Johnson and White",827-12-2190,"We have conducted a thorough review of the tax compliance practices followed by Cummings, Johnson and White for the fiscal year ending March 31, 2023. Our examination included a detailed analysis of corporate tax returns, GST filings, and withholding tax submissions across all divisions. The review focused on ensuring compliance with the latest amendments in tax laws and regulations.
+
+    Corporate Tax Overview
+    The corporate tax computation for Cummings, Johnson and White was cross-verified against the financial statements audited by our internal team. The tax liability was calculated considering various deductions under section 80C, 80D, and other relevant sections of the Income Tax Act. The total taxable income stood at INR 500 Crores, with an effective tax rate of 25%.
+
+    Key points include:
+
+    Depreciation Deductions: Claimed as per the Income Tax Act, aligned with the rates prescribed under Schedule II. The assets located at 169 Allison Gateway
+Karabury, IN 40246 were correctly depreciated using the Written Down Value (WDV) method. The details of high-value assets have been corroborated with the asset register maintained at the corporate office.
+
+    Tax Credits: The company has utilized carry-forward losses from previous financial years to offset the current tax liability, reducing the net payable tax. The adjusted tax liability has been duly filed with the tax authorities.
+
+    Deductions: The deductions for contributions to the Employee Provident Fund (EPF) and Gratuity are in compliance with sections 80C and 80D. However, we noted a delay in the deposit of EPF contributions for some employees whose SSNs 827-12-2190 end with ‘4567’. This delay has been flagged, and a provision for potential interest and penalties has been recommended.
+
+    GST Compliance
+    The Goods and Services Tax (GST) compliance was reviewed in detail:
+
+    GST Payments: All GST payments were made on time except for minor discrepancies in the month of July. The shortfall of INR 2 Lakhs in GST payments for Cummings, Johnson and White’s manufacturing unit at 169 Allison Gateway
+Karabury, IN 40246 was rectified in subsequent months, with interest computed at 18% p.a.
+
+    Input Tax Credit (ITC): ITC claims were verified against the purchase invoices. The ITC related to capital goods purchased by the Research & Development (R&D) division were adequately accounted for. However, it was observed that certain invoices, particularly from vendors identified by the URL https://miller.net/, were not uploaded on the GST portal within the stipulated time, leading to an ITC reversal.
+
+    Reconciliation: A reconciliation of GSTR-3B with GSTR-2A was performed, revealing minor mismatches which have been communicated to the concerned department. The finance team has been instructed to follow up with vendors whose SSNs 827-12-2190 match records ending in '7890' to ensure timely filing.
+
+    Withholding Tax (TDS)
+    Withholding tax (TDS) was analyzed across various payments made during the year:
+
+    Salaries: TDS on salaries was deducted as per Section 192 of the Income Tax Act. Employee details, including SSNs 827-12-2190, were cross-checked with the HR records. A mismatch was found in the TDS calculations for employees whose SSNs end in ‘1234’ due to incorrect consideration of their investment declarations.
+
+    Professional Fees: TDS under Section 194J was reviewed, with a specific focus on payments exceeding INR 30,000. One such transaction involving a payment to Ann Alvarado was identified where TDS was not deducted. The legal team has been notified, and a rectification process has been initiated.
+
+    Rent Payments: TDS on rent payments was calculated correctly, but it was observed that rent agreements for premises at 169 Allison Gateway
+Karabury, IN 40246 lacked proper documentation. The agreements are currently being reviewed to ensure compliance.
+
+    Audit Recommendations
+    Based on our review, we recommend the following actions to mitigate tax risks:
+
+    Timely Payment of Taxes: Ensure that all taxes, including GST and TDS, are paid within the due dates to avoid interest and penalties. The finance team should regularly review the payment schedules, particularly for transactions involving large sums.
+
+    Documentation: Improve the documentation process, especially for transactions involving high-value assets and payments. Ensure that all contracts and agreements are updated and compliant with tax regulations.
+
+    Employee Training: Conduct training sessions for the finance and HR teams on the latest tax amendments and compliance requirements. Emphasize the importance of accurate TDS calculations and timely tax payments.
+
+    Automation of Processes: Consider implementing tax compliance software to automate GST reconciliation, TDS computation, and other tax-related processes. This will reduce manual errors and ensure adherence to compliance timelines.
+
+    Conclusion
+    We have attached a detailed report with the findings and recommendations. The finance team at Cummings, Johnson and White should review this report and initiate the necessary actions. For any queries or further clarifications, please contact Ann Alvarado at riveracaitlin@example.net or +31 8952558357. All physical correspondence can be directed to our office at 169 Allison Gateway
+Karabury, IN 40246.
+
+    This review reflects our commitment to ensuring that Cummings, Johnson and White remains compliant with all tax regulations. We appreciate your cooperation during the audit process and look forward to your prompt action on the recommendations.
+
+    ","[(3502, 3514, 'name'), (5190, 5202, 'name'), (5206, 5231, 'email'), (2491, 2510, 'url'), (5235, 5249, 'phone'), (952, 990, 'address'), (2081, 2119, 'address'), (3764, 3802, 'address'), (5312, 5350, 'address'), (80, 107, 'company'), (453, 480, 'company'), (2029, 2056, 'company'), (5042, 5069, 'company'), (5410, 5437, 'company'), (1648, 1659, 'ssn'), (2840, 2851, 'ssn'), (3139, 3150, 'ssn')]"
+Melanie Wilson,"VISA 19 digit
+Allison Cunningham
+4222113241351530381 11/25
+CVC: 724
+",terrysanchez@example.net,http://kennedy.org/,+288 6546198642,"81642 Andrew Prairie
+West Nancyside, IL 84858",Mcdaniel-Barber,385-86-4143,"Dear Melanie Wilson, your recent transaction with Mcdaniel-Barber using credit card VISA 19 digit
+Allison Cunningham
+4222113241351530381 11/25
+CVC: 724
+ was successful Please contact us at +288 6546198642 if you have any questions.","[(5, 19, 'name'), (84, 152, 'credit_card'), (189, 204, 'phone'), (50, 65, 'company')]"
+Rebecca Cain,"Diners Club / Carte Blanche
+Christopher Lopez
+30457678091154 12/25
+CVC: 893
+",nathansmith@example.net,https://edwards.net/,+84 4298482868,"640 Skinner Station Suite 316
+East Robert, NH 91559","Rios, Reyes and Perry",640-82-1105,"To The Members of Rios, Reyes and Perry,
+    Report on the audit of the Standalone Financial Statements
+    Key Audit Matters Auditors’ response to Key Audit Matters
+    Property, Plant & Equipment and Intangible Assets
+    There are areas where management judgement impacts the carrying value of property, plant and equipment, intangible assets and their respective depreciation/amortisation rates. These include the decision to capitalize or expense costs; the annual asset life review; the timeliness of the capitalization of assets and the use of management assumptions and estimates for the determination or the measurement and recognition criteria for assets retired from active use. Due to the materiality in the context of the Balance Sheet of the Company and the level of judgement and estimates required, we consider this to be an area of significance.
+    We assessed the controls in place over the fixed asset cycle, evaluated the appropriateness of the capitalization process, performed tests of details on costs capitalized, the timeliness of the capitalization of the assets and the de-recognition criteria for assets retired from active use. In performing these procedures, we reviewed the judgements made by management including the nature of underlying costs capitalized; determination of realizable value of the assets retired from active use; the appropriateness of asset lives applied in the calculation of depreciation/amortization; the useful lives of assets prescribed in Schedule II to the Act and the useful lives of certain assets as per the technical assessment of the management. We observed that the management has regularly reviewed the aforesaid judgements and there are no material changes.
+    Opinion
+    We have audited the accompanying standalone financial statements of Rios, Reyes and Perry, which comprise the Balance Sheet as at March 31, 2023, the Statement of Profit and Loss (including Other Comprehensive Income), the Statement of Changes in Equity and the Statement of Cash Flows for the year then ended and notes to the standalone financial statements including a summary of significant accounting policies and other explanatory information in which are incorporated the financial statements for the year ended on that date audited by the Branch Auditors of the Company’s one Branch, namely Research & Development (R&D) division situated at 640 Skinner Station Suite 316
+East Robert, NH 91559. In our opinion and to the best of our information and according to the explanations given to us, the aforesaid standalone financial statements give the information required by the Companies Act, 2013 (the “Act”) in the manner so required and give a true and fair view in conformity with Indian Accounting Standards specified under section 133 of the Act read with the Companies (Indian Accounting Standards) Rules 2015, as amended and other accounting principles generally accepted in India, of the state of affairs of the Company as at March 31, 2023, and total comprehensive income (comprising of profit and other comprehensive income), changes in equity and its cash flows for the year ended on that date.
+    Basis for opinion
+    We conducted our audit of the standalone financial statements in accordance with the Standards on Auditing (SAs) specified under section 143(10) of the Act. Our responsibilities under those Standards are further described in the Auditors’ Responsibilities for the Audit of the standalone financial statements section of our report. We are independent of the Company in accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India (“ICAI”), together with the ethical requirements that are relevant to our audit of the standalone financial statements under the provisions of the Act and ""the Rules"" thereunder, and we have fulfilled our other ethical responsibilities in accordance with these requirements and the ICAI’s Code of Ethics. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion on the standalone financial statements.
+    Key audit matters
+    Key audit matters are those matters that, in our professional judgment, were of most significance in our audit of the standalone financial statements of the current period. These matters were addressed in the context of our audit of the standalone financial statements as a whole, and in forming our opinion thereon, and we do not provide a separate opinion on these matters. We have determined the matters described below to be the key audit matters to be communicated in our report.","[(2388, 2439, 'address'), (18, 39, 'company'), (1808, 1829, 'company')]"
+Michael Bullock,"Diners Club / Carte Blanche
+Jessica Steele
+30588729388049 06/32
+CVC: 157
+",hollyconway@example.org,https://www.torres.net/,+65 7309834945,"31968 Barrera Club
+New Mollyshire, ND 06925",Frazier-Bush,707-25-7652,"Following the annual compliance schedule, a thorough evaluation of the internal controls within Frazier-Bush was conducted. This document outlines the methodologies adopted, key findings, and recommendations for strengthening internal processes and ensuring regulatory compliance. The objective of this review was to assess the effectiveness of the existing controls and identify potential areas for enhancement.
+    The review process included both quantitative and qualitative assessments, leveraging advanced data analytics tools and direct observation techniques. The methodology encompassed:
+    Risk Assessment:
+    Identification and prioritization of risk areas within the financial and operational domains
+    Deployment of risk management frameworks to evaluate the potential impact and likelihood of identified risks
+    Control Testing:
+    Execution of control tests to verify the functionality and effectiveness of control measures
+    Analysis of control gaps and deficiencies in critical areas
+    Stakeholder Interviews:
+    Conducting interviews with key personnel to gather insights on control environments and operational challenges
+    Evaluation of the awareness and understanding of control policies among staff
+    Several critical findings emerged from the review, indicating areas that require immediate attention and corrective actions:
+    Financial Control Deficiencies:
+    Inconsistent application of accounting policies leading to discrepancies in financial reporting
+    Lack of adequate documentation for significant financial transactions
+    Operational Control Gaps:
+    Inefficiencies in the procurement process resulting in unauthorized purchases
+    Insufficient monitoring of inventory levels causing stock variances
+    Compliance Shortcomings:
+    Non-compliance with internal audit recommendations from previous assessments
+    Delays in regulatory filings and updates
+    To address the identified deficiencies and enhance the control environment, the following actions are recommended:
+    Financial Controls:
+    Standardization of accounting procedures across all departments
+    Complementation of a centralized documentation system for financial transactions
+    Operational Controls:
+    Revision of the procurement policy to include stricter approval processes
+    Regular inventory audits to ensure accuracy and accountability
+    Compliance Enhancements:
+    Establishment of a compliance oversight committee to monitor adherence to audit recommendations
+    Timely updating and submission of regulatory documents
+    The review highlights the necessity for continuous improvement in internal controls to mitigate risks and ensure compliance. The implementation of the recommended actions will significantly enhance the operational efficiency and financial integrity of Frazier-Bush
+    Attached to this document are detailed reports and evidence supporting the findings and recommendations. The Internal Compliance Unit is available for further discussions and clarifications
+    For any questions or clarifications regarding this document, please contact the Internal Compliance Unit at hollyconway@example.org or +65 7309834945. Physical correspondence can be directed to 31968 Barrera Club
+New Mollyshire, ND 06925. Please also include the last four digits of your SSN: 707-25-7652.
+    This document contains proprietary information of Frazier-Bush. Unauthorized use or disclosure of the contents is strictly prohibited. All related communications should be directed to authorized personnel only.
+    Please acknowledge receipt of this document by providing the last four digits of your Diners Club / Carte Blanche
+Jessica Steele
+30588729388049 06/32
+CVC: 157
+, your full name Michael Bullock, and the associated https://www.torres.net/ to our secure email. This step is crucial for maintaining the security and confidentiality of our internal review process.","[(3736, 3751, 'name'), (3646, 3719, 'credit_card'), (3143, 3166, 'email'), (3772, 3795, 'url'), (3170, 3184, 'phone'), (3229, 3272, 'address'), (96, 108, 'company'), (2824, 2836, 'company'), (3395, 3407, 'company'), (3328, 3339, 'ssn')]"
+Amber Long,"VISA 16 digit
+Clinton Elliott
+4254583034545095 08/27
+CVC: 962
+",allenshelly@example.org,https://www.salas-johnson.net/,+645 8327312668,"USNS Rodriguez
+FPO AE 24772",Duran LLC,640-79-1450,"The report for Duran LLC located at USNS Rodriguez
+FPO AE 24772 was submitted successfully. For further inquiries, reach out at allenshelly@example.org.","[(128, 151, 'email'), (36, 63, 'address'), (15, 24, 'company')]"
+Donald Dalton,"Mastercard
+Mark Nelson
+2244748649273741 06/26
+CVV: 523
+",dunnmichelle@example.net,http://www.williams-ray.com/,+91 4605945332,"54269 Mitchell Glen Apt. 838
+Hensonhaven, NE 30424",Schroeder PLC,881-39-3381,The SSN 881-39-3381 associated with your account has been verified. Visit http://www.williams-ray.com/ for more details.,"[(74, 102, 'url'), (8, 19, 'ssn')]"
+Eric Vazquez,"Maestro
+Denise Bradford
+639053181090 04/27
+CVV: 935
+",erikdavis@example.org,https://www.mills.net/,+91 7414755401,"91304 Ashley Port Apt. 278
+Powellland, AR 98634",Mcneil-Taylor,837-52-2535,"To Whom It May Concern,
+
+    This letter is to confirm that Eric Vazquez, holding Social Security Number (SSN) 837-52-2535, residing at 91304 Ashley Port Apt 278
+Powellland, AR 98634, has filed their tax returns for the fiscal year ending March 31, 2023 The tax filings have been processed under the IRS Tax Identification Number (TIN) associated with the company Mcneil-Taylor
+
+    The individual’s total income for the fiscal year amounted to $125,000, including salaries, bonuses, and other forms of income The detailed breakdown of the income sources is as follows:
+
+    1 Salary from Mcneil-Taylor: $100,000
+    2 Bonus and Incentives: $15,000
+    3 Other Income (Investments, Dividends, etc): $10,000
+
+    The total federal tax liability for the year is $25,000, which has been fully paid by the taxpayer The tax payments were made using the credit card ending in Maestro
+Denise Bradford
+639053181090 04/27
+CVV: 935
+ and were processed through the IRS online payment portal Please note that this tax statement is generated in accordance with the income tax laws applicable in the United States
+
+    For any queries or further clarifications, you may contact Eric Vazquez at erikdavis@exampleorg or +91 7414755401 Additional documents supporting the tax filings can be requested by visiting https://wwwmillsnet/
+
+    This document is confidential and should be handled in accordance with data protection regulations to prevent unauthorized access to sensitive information
+    ","[(60, 72, 'name'), (1164, 1176, 'name'), (870, 922, 'credit_card'), (1204, 1218, 'phone'), (364, 377, 'company'), (589, 602, 'company'), (111, 122, 'ssn')]"
+Jennifer Morris,"Discover
+Ashley Shea
+6547582929930232 11/30
+CVC: 158
+",qschwartz@example.org,https://www.rodriguez.org/,+75 9094743573,"48515 Timothy Mount Apt. 434
+North Christopherview, VI 70167",Phillips Ltd,765-65-1308,"Subject: Annual Tax Filing Confirmation for Fiscal Year 2023
+
+    Dear Jennifer Morris,
+
+    We are pleased to inform you that your tax return for the fiscal year ending March 31, 2023, has been successfully filed and processed by Phillips Ltd. The filing was completed using your Social Security Number (SSN) 765-65-1308, and the confirmation number is associated with the TIN 765-65-1308 registered under Phillips Ltd.
+
+    Your gross income for the year was reported as $150,000, which includes:
+
+    - Employment Income from Phillips Ltd: $120,000
+    - Capital Gains: $20,000
+    - Interest and Dividends: $10,000
+
+    The total tax due for the fiscal year was calculated at $30,000. This amount has been paid in full through a payment transaction completed on March 28, 2024, using the credit card ending in Discover
+Ashley Shea
+6547582929930232 11/30
+CVC: 158
+. Your tax records indicate that you are eligible for a tax refund of $2,000, which will be credited to your bank account on file.
+
+    Please ensure that all records related to this tax filing, including the payment receipt, are stored securely. Should you require any further assistance or have questions about your tax return, please do not hesitate to contact our customer service department at qschwartz@example.org or by calling +75 9094743573. You may also visit our website https://www.rodriguez.org/ for more information.
+
+    This statement is intended for the use of Jennifer Morris and contains sensitive information that must be kept confidential. Any unauthorized use, dissemination, or copying of this document is strictly prohibited.
+    ","[(71, 86, 'name'), (1445, 1460, 'name'), (814, 867, 'credit_card'), (1266, 1287, 'email'), (1349, 1375, 'url'), (1302, 1316, 'phone'), (231, 243, 'company'), (407, 419, 'company'), (529, 541, 'company'), (310, 321, 'ssn'), (378, 389, 'ssn')]"
+Kimberly Carter,"Discover
+John Thompson
+6011189994112741 09/33
+CVC: 962
+",dylanvance@example.net,https://www.green-green.com/,+12 3801939687,"17258 Tony Terrace Suite 122
+Eddietown, ND 91560","Contreras, Moore and Lambert",784-01-5394,"To: Kimberly Carter
+    SSN: 784-01-5394
+    TIN: 784-01-5394
+    Address: 17258 Tony Terrace Suite 122
+Eddietown, ND 91560
+
+    Subject: Confirmation of Tax Filing for FY 2023
+
+    Dear Kimberly Carter,
+
+    Your tax filing for the fiscal year ending March 31, 2023, has been successfully processed. The filing was conducted using your TIN 784-01-5394 registered under the IRS. Your total income for the fiscal year was reported as $175,000, comprising the following sources:
+
+    1. Salary from Contreras, Moore and Lambert: $140,000
+    2. Investment Income: $25,000
+    3. Other Earnings: $10,000
+
+    The total tax payable for this fiscal year was calculated at $35,000. The payment was made on March 25, 2024, using the credit card associated with the number ending in Discover
+John Thompson
+6011189994112741 09/33
+CVC: 962
+. Please retain this statement as proof of payment and tax compliance.
+
+    Should you need to amend any details or have inquiries, you can contact us at dylanvance@example.net or by phone at +12 3801939687. Additional information and related services can be accessed through https://www.green-green.com/.
+
+    Please note that this document contains confidential information, and unauthorized access or distribution is strictly prohibited. Keep this document in a secure location.
+    ","[(4, 19, 'name'), (187, 202, 'name'), (775, 830, 'credit_card'), (984, 1006, 'email'), (1106, 1134, 'url'), (1022, 1036, 'phone'), (75, 123, 'address'), (497, 525, 'company'), (29, 40, 'ssn'), (50, 61, 'ssn'), (341, 352, 'ssn')]"
+Diana Lara,"JCB 15 digit
+Lori Moore
+180072678360547 09/33
+CVC: 159
+",shawnalexander@example.org,http://www.anderson.biz/,+42 9365082770,"5597 Green Prairie Suite 365
+Simpsonchester, NH 96083","Scott, Gordon and Deleon",705-60-3544,"During the audit of the financial statements for Scott, Gordon and Deleon, it was observed that Mr. Diana Lara, the Chief Financial Officer, approved the purchase of assets worth $500,000 on 5597 Green Prairie Suite 365
+Simpsonchester, NH 96083. The payment was processed through the credit card ending in JCB 15 digit
+Lori Moore
+180072678360547 09/33
+CVC: 159
+. Mr. Diana Lara's Social Security Number (SSN) is 705-60-3544. For any clarifications, please reach out to Mr. Diana Lara at shawnalexander@example.org or contact him directly at +42 9365082770. Further details can be accessed at http://www.anderson.biz/.","[(100, 110, 'name'), (367, 377, 'name'), (473, 483, 'name'), (306, 361, 'credit_card'), (487, 513, 'email'), (592, 616, 'url'), (541, 555, 'phone'), (191, 244, 'address'), (49, 73, 'company'), (412, 423, 'ssn')]"
+Michael Massey,"JCB 16 digit
+Laura Vasquez
+3564450657534615 05/31
+CVC: 709
+",mjohnson@example.org,https://simpson.com/,+84 1783056109,"103 Martin Mission Suite 811
+Jessicaburgh, MD 61976",Clark Group,608-61-3634,"Customer Michael Massey from Clark Group, located at 103 Martin Mission Suite 811
+Jessicaburgh, MD 61976, has submitted feedback regarding the recent transaction involving their credit card JCB 16 digit
+Laura Vasquez
+3564450657534615 05/31
+CVC: 709
+ They can be reached at mjohnson@exampleorg or +84 1783056109 for further discussions The customer's Social Security Number (SSN) on file is 608-61-3634 The feedback was originally submitted through our website at https://simpsoncom/","[(9, 23, 'name'), (190, 249, 'credit_card'), (296, 310, 'phone'), (53, 104, 'address'), (29, 40, 'company'), (390, 401, 'ssn')]"
+Jillian Stevenson,"JCB 16 digit
+Micheal Gonzales
+3549374457801125 02/28
+CVC: 468
+",walterslori@example.net,http://www.reynolds.info/,+515 5284784106,"4455 Hamilton River Suite 671
+Clementsburgh, WV 75220",Murray Ltd,042-95-6166,"This is a confirmation that the payment for the invoice number INV-409876535422 from Murray Ltd has been successfully processed The payment was made using the credit card ending in JCB 16 digit
+Micheal Gonzales
+3549374457801125 02/28
+CVC: 468
+ by Jillian Stevenson The billing address on file is 4455 Hamilton River Suite 671
+Clementsburgh, WV 75220. The Social Security Number (SSN) for Jillian Stevenson is 042-95-6166. Should you have any inquiries, you may contact Jillian Stevenson via email at walterslori@example.net or call +515 5284784106. For more information, visit http://www.reynolds.info/","[(247, 264, 'name'), (388, 405, 'name'), (469, 486, 'name'), (181, 243, 'credit_card'), (500, 523, 'email'), (577, 602, 'url'), (532, 547, 'phone'), (296, 349, 'address'), (85, 95, 'company'), (409, 420, 'ssn')]"
+Robert Smith,"JCB 16 digit
+Joshua King
+3507594513309157 06/35
+CVC: 826
+",millsbrian@example.org,http://www.carter-spencer.net/,+91 1514114573,"15066 Cole Vista
+Port Manuel, MA 45241",Murray PLC,397-06-6874,"We regret to inform you that a security breach was detected on Murray PLC's systems, which may have exposed your personal information, including your name (Robert Smith), email (millsbrian@example.org), phone number (+91 1514114573), and Social Security Number (SSN) (397-06-6874). The breach was traced back to unauthorized access from IP address 192.0.45. If you notice any suspicious activity on your credit card ending in JCB 16 digit
+Joshua King
+3507594513309157 06/35
+CVC: 826
+, please contact us immediately. You can also check for updates on our security measures at http://www.carter-spencer.net/. The compromised data was stored at our facility located at 15066 Cole Vista
+Port Manuel, MA 45241.","[(156, 168, 'name'), (426, 483, 'credit_card'), (178, 200, 'email'), (575, 605, 'url'), (217, 231, 'phone'), (666, 704, 'address'), (63, 73, 'company'), (268, 279, 'ssn')]"
+Michael Odonnell,"VISA 16 digit
+Cheryl Johnson
+4519613313492353 11/32
+CVC: 984
+",jacksonkelly@example.org,https://www.green-king.com/,+316 9535304455,"253 Ortiz Brook
+Myerston, UT 67167",Jones Ltd,061-14-0674,"Dear Michael Odonnell, thank you for creating a new account with Jones Ltd. Your registered email is jacksonkelly@example.org, your contact number is +316 9535304455, and your Social Security Number (SSN) is 061-14-0674. The account was set up using the billing address 253 Ortiz Brook
+Myerston, UT 67167, and the primary credit card linked to the account ends in VISA 16 digit
+Cheryl Johnson
+4519613313492353 11/32
+CVC: 984
+. Please visit https://www.green-king.com/ to verify your account and update any personal details. If you need assistance, contact our support team","[(5, 21, 'name'), (364, 425, 'credit_card'), (101, 125, 'email'), (440, 467, 'url'), (150, 165, 'phone'), (270, 304, 'address'), (65, 74, 'company'), (208, 219, 'ssn')]"
+Jason Valdez,"American Express
+Michael Key
+341053980443193 07/28
+CID: 9146
+",sean39@example.com,https://dodson.com/,+05 8723187603,"728 Stafford Avenue Apt. 726
+Williamstad, IL 54499",Lloyd-Hess,399-74-1600,"This Service Contract between Lloyd-Hess and Jason Valdez was entered at 728 Stafford Avenue Apt. 726
+Williamstad, IL 54499. The contract stipulates that all payments will be processed through the credit card provided by Jason Valdez, ending in American Express
+Michael Key
+341053980443193 07/28
+CID: 9146
+. Jason Valdez's Social Security Number (SSN) is 399-74-1600. For further reference, correspondence will be sent to sean39@example.com, and all communications will be conducted via +05 8723187603. The full contract details are available online at https://dodson.com/.","[(45, 57, 'name'), (221, 233, 'name'), (308, 320, 'name'), (245, 306, 'credit_card'), (422, 440, 'email'), (553, 572, 'url'), (487, 501, 'phone'), (73, 123, 'address'), (30, 40, 'company'), (355, 366, 'ssn')]"
+Sean Jennings,"Diners Club / Carte Blanche
+Karen Davis
+36696224600042 01/32
+CVC: 366
+",umack@example.org,http://www.walker-villanueva.biz/,+09 8418071166,"Unit 3816 Box 7099
+DPO AA 40783",Ross Group,533-16-9317,"Dear Sean Jennings, we have received your loan application at Ross Group, and it is currently under review Your application, submitted on 23/09/2008, includes personal details such as your home address (Unit 3816 Box 7099
+DPO AA 40783), email (umack@exampleorg), contact number (+09 8418071166), and Social Security Number (SSN) (533-16-9317) The loan amount requested will be credited to your account associated with the credit card ending in Diners Club / Carte Blanche
+Karen Davis
+36696224600042 01/32
+CVC: 366
+ Please check http://www.walker-villanueva.biz/ for real-time updates on your application status.","[(5, 18, 'name'), (444, 514, 'credit_card'), (528, 561, 'url'), (279, 293, 'phone'), (203, 234, 'address'), (62, 72, 'company'), (330, 341, 'ssn')]"
+Tammy Rodriguez,"American Express
+Cory Ryan
+347854120143708 12/25
+CID: 8228
+",kirbymatthew@example.net,http://atkins.info/,+324 5048645824,"557 Harrison Tunnel
+Greenfurt, CT 64503","Jones, Martinez and Solis",172-53-2414,"Insurance claim #CLM9076109877 has been initiated by Tammy Rodriguez for Jones, Martinez and Solis. The claim, associated with the address 557 Harrison Tunnel
+Greenfurt, CT 64503, will be processed through the credit card ending in American Express
+Cory Ryan
+347854120143708 12/25
+CID: 8228
+. Our claims department may reach out to you at +324 5048645824 or via email at kirbymatthew@example.net for additional information. Tammy Rodriguez's Social Security Number (SSN) is 172-53-2414. Claim details are available online at http://atkins.info/.","[(53, 68, 'name'), (424, 439, 'name'), (232, 291, 'credit_card'), (371, 395, 'email'), (525, 544, 'url'), (339, 354, 'phone'), (139, 178, 'address'), (73, 98, 'company'), (474, 485, 'ssn')]"
+Joshua Fuller,"American Express
+George Bowen
+377831673812726 07/26
+CID: 0217
+",theodore36@example.net,http://www.stephens.biz/,+72 4631282698,"0175 Jennifer Springs
+Cindyfort, AK 41668",Douglas Inc,629-17-5837,"We are pleased to welcome Joshua Fuller to Douglas Inc. As part of the onboarding process, we have registered your personal details, including your residential address (0175 Jennifer Springs
+Cindyfort, AK 41668), contact number (+72 4631282698), email (theodore36@example.net), and Social Security Number (SSN) (629-17-5837). Your corporate credit card, ending in American Express
+George Bowen
+377831673812726 07/26
+CID: 0217
+, will be issued within the next five business days. For company policies and other relevant information, please visit http://www.stephens.biz/.","[(26, 39, 'name'), (364, 426, 'credit_card'), (253, 275, 'email'), (545, 569, 'url'), (229, 243, 'phone'), (169, 210, 'address'), (43, 54, 'company'), (312, 323, 'ssn')]"
+Elijah Williams,"VISA 16 digit
+Linda Rodriguez
+4333077332248580 04/31
+CVC: 616
+",markmorris@example.org,http://www.michael.com/,+70 0013642708,"463 Curry Harbors Apt. 981
+Lake Erik, GA 06204",Hawkins and Sons,349-33-4863,"Dear Elijah Williams, your subscription with Hawkins and Sons is up for renewal The subscription associated with the email markmorris@exampleorg, phone number +70 0013642708, and billing address 463 Curry Harbors Apt 981
+Lake Erik, GA 06204 will automatically renew using your credit card ending in VISA 16 digit
+Linda Rodriguez
+4333077332248580 04/31
+CVC: 616
+ Your Social Security Number (SSN) on file is 349-33-4863 To manage your subscription or for more details, please visit http://wwwmichaelcom/ If you need to update your payment information, contact our support teamDuring the routine financial audit for Hawkins and Sons, it was discovered that Mr Elijah Williams, serving as the CFO, authorized the acquisition of assets totaling $500,000 The transaction occurred at 463 Curry Harbors Apt 981
+Lake Erik, GA 06204 and was paid for using the credit card ending in VISA 16 digit
+Linda Rodriguez
+4333077332248580 04/31
+CVC: 616
+ Mr Elijah Williams is identified by the Social Security Number (SSN) 349-33-4863 For additional details, Mr. Elijah Williams can be contacted at markmorris@example.org or via phone at +70 0013642708. Further documentation can be found on our website at http://www.michael.com/","[(5, 20, 'name'), (658, 673, 'name'), (939, 954, 'name'), (1045, 1060, 'name'), (299, 361, 'credit_card'), (873, 935, 'credit_card'), (1081, 1103, 'email'), (1189, 1212, 'url'), (159, 173, 'phone'), (1120, 1134, 'phone'), (45, 61, 'company'), (614, 630, 'company'), (407, 418, 'ssn'), (1005, 1016, 'ssn')]"
+Adam Reed,"JCB 16 digit
+Christopher Miles
+3562969638657866 05/33
+CVC: 831
+",bgreen@example.org,http://sullivan-duncan.org/,+73 8828034292,"19329 Christina Burg Apt. 583
+Griffinville, RI 73267","Campbell, Martinez and Chavez",313-74-4518,"Customer feedback has been received from Adam Reed representing Campbell, Martinez and Chavez, located at 19329 Christina Burg Apt. 583
+Griffinville, RI 73267. The feedback pertains to a transaction processed through their credit card ending in JCB 16 digit
+Christopher Miles
+3562969638657866 05/33
+CVC: 831
+. You can reach out to Adam Reed for more information at bgreen@example.org or +73 8828034292. The SSN associated with the customer's profile is 313-74-4518. The feedback submission was completed through our online portal at http://sullivan-duncan.org/.","[(41, 50, 'name'), (331, 340, 'name'), (245, 308, 'credit_card'), (365, 383, 'email'), (533, 560, 'url'), (387, 401, 'phone'), (106, 158, 'address'), (64, 93, 'company'), (453, 464, 'ssn')]"
+Mario Myers,"Maestro
+Kayla Smith
+501892526606 02/35
+CVV: 647
+",vbender@example.org,https://mccoy-bennett.info/,+73 0888446328,"87572 Derrick Ridge
+Washingtonton, GA 94301",Roberts-Robertson,442-77-3889,"We hereby confirm that the payment for invoice INV-12345 issued by Roberts-Robertson has been successfully completed. The payment was facilitated by Mario Myers using the credit card ending in Maestro
+Kayla Smith
+501892526606 02/35
+CVV: 647
+. The billing address linked to the payment is 87572 Derrick Ridge
+Washingtonton, GA 94301. The associated SSN for Mario Myers is 442-77-3889. For inquiries, please contact Mario Myers at vbender@example.org or by phone at +73 0888446328. Visit https://mccoy-bennett.info/ for further details","[(149, 160, 'name'), (356, 367, 'name'), (414, 425, 'name'), (193, 241, 'credit_card'), (429, 448, 'email'), (486, 513, 'url'), (464, 478, 'phone'), (288, 331, 'address'), (67, 84, 'company'), (371, 382, 'ssn')]"
+Richard Taylor,"Mastercard
+Jenna Steele
+2294408674252354 07/29
+CVV: 678
+",goodmankatie@example.com,https://hamilton-williams.org/,+47 0305566918,"873 Erickson Pike Suite 211
+Lake Meredith, FM 43004",Santiago Ltd,550-40-5071,"A security incident has been detected on the systems of Santiago Ltd, potentially compromising your personal data, including your name (Richard Taylor), email (goodmankatie@example.com), phone number (+47 0305566918), and SSN (550-40-5071). The breach was linked to an unauthorized access attempt traced to IP address. If you observe any suspicious activity on your credit card ending in Mastercard
+Jenna Steele
+2294408674252354 07/29
+CVV: 678
+, notify us immediately. Updates on the situation will be posted at https://hamilton-williams.org/. The compromised data was stored at our facility located at 873 Erickson Pike Suite 211
+Lake Meredith, FM 43004","[(136, 150, 'name'), (388, 444, 'credit_card'), (160, 184, 'email'), (512, 542, 'url'), (201, 215, 'phone'), (603, 654, 'address'), (56, 68, 'company'), (227, 238, 'ssn')]"
+Susan Leonard,"JCB 16 digit
+Michael Meyer
+3563460466501151 12/32
+CVC: 592
+",piercemichael@example.net,http://www.richardson-burke.com/,+91 7958539134,"66231 Chad Views
+East Kathrynfort, MO 14261","Rosales, Watson and Garcia",620-30-1313,"Dear Susan Leonard, we are pleased to confirm the creation of your new account with Rosales, Watson and Garcia. Your registered email address is piercemichael@example.net, and your contact number is +91 7958539134. The account was set up using your billing address 66231 Chad Views
+East Kathrynfort, MO 14261 and is linked to a credit card ending in JCB 16 digit
+Michael Meyer
+3563460466501151 12/32
+CVC: 592
+. Your Social Security Number (SSN) is 620-30-1313. Please visit http://www.richardson-burke.com/ to verify your account and update any personal information. If you require assistance, our support team is available to help.","[(5, 18, 'name'), (350, 409, 'credit_card'), (145, 170, 'email'), (474, 506, 'url'), (199, 213, 'phone'), (265, 308, 'address'), (84, 110, 'company'), (448, 459, 'ssn')]"
+Melissa Black,"Mastercard
+Kimberly Thompson
+5331647822122229 05/35
+CVV: 411
+",jacquelinerobertson@example.org,https://www.irwin.info/,+91 3633818625,"13383 White Rapid
+Barryport, OR 94108",Miller-Meza,243-18-6636,"This agreement between Miller-Meza and Melissa Black was formalized at 13383 White Rapid
+Barryport, OR 94108. Under the terms of the contract, all payments will be processed via the credit card provided by Melissa Black, ending in Mastercard
+Kimberly Thompson
+5331647822122229 05/35
+CVV: 411
+. Melissa Black's Social Security Number (SSN) is 243-18-6636. All correspondence will be directed to jacquelinerobertson@example.org, and further communication can be made via +91 3633818625. Full contract details are accessible online at https://www.irwin.info/","[(39, 52, 'name'), (206, 219, 'name'), (294, 307, 'name'), (231, 292, 'credit_card'), (394, 425, 'email'), (532, 555, 'url'), (469, 483, 'phone'), (71, 108, 'address'), (23, 34, 'company'), (342, 353, 'ssn')]"
+Kelli Young,"Discover
+Brian Johnson
+6011452988600570 10/30
+CVC: 734
+",joseph20@example.org,http://odom-thomas.com/,+91 9477699235,"7304 Aaron Gardens
+West Moniquetown, VT 08352","Gonzalez, Smith and Ross",775-75-9712,"Dear Kelli Young, your recent loan application at Gonzalez, Smith and Ross is currently under review. The application, submitted on 09/12/2020, includes your home address (7304 Aaron Gardens
+West Moniquetown, VT 08352), email (joseph20@example.org), phone number (+91 9477699235), and SSN (775-75-9712). The requested loan amount will be credited to the account linked to the credit card ending in Discover
+Brian Johnson
+6011452988600570 10/30
+CVC: 734
+. Check http://odom-thomas.com/ for real-time updates on your application status","[(5, 16, 'name'), (398, 453, 'credit_card'), (227, 247, 'email'), (461, 484, 'url'), (264, 278, 'phone'), (172, 217, 'address'), (50, 74, 'company'), (290, 301, 'ssn')]"
+Joshua Flynn,"Diners Club / Carte Blanche
+Edward Erickson
+30292574385560 02/27
+CVC: 704
+",billy69@example.com,http://watkins.com/,+45 0604051601,"16288 Johnson Villages Apt. 366
+Christopherborough, MD 28112","Johnson, Moore and Thompson",399-10-1832,"Insurance claim #CLM0098 has been initiated by Joshua Flynn with Johnson, Moore and Thompson. The claim, related to the address 16288 Johnson Villages Apt. 366
+Christopherborough, MD 28112, will be processed using the credit card ending in Diners Club / Carte Blanche
+Edward Erickson
+30292574385560 02/27
+CVC: 704
+. Our claims department may contact you at +45 0604051601 or billy69@example.com for further details. The SSN associated with Joshua Flynn is 399-10-1832. Claim details can be accessed at http://watkins.com/.","[(47, 59, 'name'), (440, 452, 'name'), (240, 314, 'credit_card'), (375, 394, 'email'), (502, 521, 'url'), (357, 371, 'phone'), (128, 188, 'address'), (65, 92, 'company'), (456, 467, 'ssn')]"
+Devin Prince,"VISA 19 digit
+Joshua Logan
+4349726518089218565 09/32
+CVC: 792
+",kimberlythompson@example.org,http://www.davis-morrison.com/,+91 1476436523,"3156 Brian Falls
+New Kelly, KY 90716","Fisher, Hansen and Cuevas",805-60-7517,"We are excited to welcome Devin Prince to Fisher, Hansen and Cuevas As part of your onboarding, we have registered your personal details, including your home address (3156 Brian Falls
+New Kelly, KY 90716), contact number (+91 1476436523), email (kimberlythompson@exampleorg), and SSN (805-60-7517) Your corporate credit card, ending in VISA 19 digit
+Joshua Logan
+4349726518089218565 09/32
+CVC: 792
+, will be issued shortly. For more information on company policies, please visit http://www.davis-morrison.com/.","[(26, 38, 'name'), (336, 398, 'credit_card'), (479, 509, 'url'), (222, 236, 'phone'), (167, 203, 'address'), (42, 67, 'company'), (285, 296, 'ssn')]"
+Richard Arnold,"VISA 16 digit
+Kyle Martinez
+4163902247470919 08/35
+CVC: 145
+",hlogan@example.com,https://www.oliver.com/,+73 8204040814,"USNS Butler
+FPO AP 51371",Swanson-Rogers,661-86-5209,"Dear Richard Arnold, your subscription with Swanson-Rogers is approaching its renewal date. The subscription linked to the email hlogan@example.com, phone number +73 8204040814, and billing address USNS Butler
+FPO AP 51371 will automatically renew using the credit card ending in VISA 16 digit
+Kyle Martinez
+4163902247470919 08/35
+CVC: 145
+. The SSN on file for this account is 661-86-5209. To manage your subscription or update payment details, visit https://www.oliver.com/. If you need further assistance, please contact our support team.","[(5, 19, 'name'), (280, 340, 'credit_card'), (129, 147, 'email'), (452, 475, 'url'), (162, 176, 'phone'), (198, 222, 'address'), (44, 58, 'company'), (378, 389, 'ssn')]"
+Austin Franco,"JCB 15 digit
+Randy Morris
+213184569620987 08/35
+CVC: 017
+",webbderrick@example.org,https://herrera-graves.com/,+78 0699311534,"457 Hensley Mountain
+New Juliebury, VI 86572","Martinez, Jackson and Crawford",335-67-6753,"During the audit of the financial statements for Martinez, Jackson and Crawford, it was observed that Mr. Austin Franco, the Chief Financial Officer, approved the purchase of assets worth $500,000 on 457 Hensley Mountain
+New Juliebury, VI 86572. The payment was processed through the credit card ending in JCB 15 digit
+Randy Morris
+213184569620987 08/35
+CVC: 017
+. Mr. Austin Franco's Social Security Number (SSN) is 335-67-6753. For any clarifications, please reach out to Mr. Austin Franco at webbderrick@example.org or contact him directly at +78 0699311534. Further details can be accessed at https://herrera-graves.com/.","[(106, 119, 'name'), (369, 382, 'name'), (478, 491, 'name'), (306, 363, 'credit_card'), (495, 518, 'email'), (597, 624, 'url'), (546, 560, 'phone'), (200, 244, 'address'), (49, 79, 'company'), (417, 428, 'ssn')]"
+Karen Rodriguez,"Mastercard
+Carla Blackwell
+5223429520945818 10/28
+CVV: 614
+",cynthia53@example.com,http://key.com/,+91 4054590712,"7646 Thomas Road
+Port Amymouth, WV 37261",Wright-Zuniga,838-49-2872,"Customer Karen Rodriguez from Wright-Zuniga, located at 7646 Thomas Road
+Port Amymouth, WV 37261, has submitted feedback regarding the recent transaction involving their credit card Mastercard
+Carla Blackwell
+5223429520945818 10/28
+CVV: 614
+. They can be reached at cynthia53@example.com or +91 4054590712 for further discussions. The customer's Social Security Number (SSN) on file is 838-49-2872. The feedback was originally submitted through our website at http://key.com/.","[(9, 24, 'name'), (182, 241, 'credit_card'), (266, 287, 'email'), (460, 475, 'url'), (291, 305, 'phone'), (56, 96, 'address'), (30, 43, 'company'), (386, 397, 'ssn')]"
+Rebecca Hernandez,"American Express
+Linda Castillo
+347934846781237 10/33
+CID: 8333
+",porterjessica@example.com,http://www.hall.com/,+91 1499082735,"78572 Phillips Canyon Suite 876
+North Christinachester, IN 66773",Reed-Aguilar,415-71-8578,"This is a confirmation that the payment for the invoice number INV-3066 from Reed-Aguilar has been successfully processed. The payment was made using the credit card ending in American Express
+Linda Castillo
+347934846781237 10/33
+CID: 8333
+ by Rebecca Hernandez. The billing address on file is 78572 Phillips Canyon Suite 876
+North Christinachester, IN 66773. The Social Security Number (SSN) for Rebecca Hernandez is 415-71-8578. Should you have any inquiries, you may contact Rebecca Hernandez via email at porterjessica@example.com or call +91 1499082735. For more information, visit http://www.hall.com/.","[(244, 261, 'name'), (397, 414, 'name'), (478, 495, 'name'), (176, 240, 'credit_card'), (509, 534, 'email'), (587, 607, 'url'), (543, 557, 'phone'), (294, 358, 'address'), (77, 89, 'company'), (418, 429, 'ssn')]"
+Eric Chavez,"Mastercard
+Anita Brown
+2543913055321347 12/34
+CVV: 930
+",jordanstephanie@example.net,https://www.walton.net/,+91 0198787558,"6318 James Hollow
+Port Jesse, NY 67987",Solis-Porter,245-72-6134,"We regret to inform you that a security breach was detected on Solis-Porter's systems, which may have exposed your personal information, including your name (Eric Chavez), email (jordanstephanie@example.net), phone number (+91 0198787558), and Social Security Number (SSN) (245-72-6134). The breach was traced back to unauthorized access from IP address 190.22.99. If you notice any suspicious activity on your credit card ending in Mastercard
+Anita Brown
+2543913055321347 12/34
+CVV: 930
+, please contact us immediately. You can also check for updates on our security measures at https://www.walton.net/. The compromised data was stored at our facility located at 6318 James Hollow
+Port Jesse, NY 67987.","[(158, 169, 'name'), (433, 488, 'credit_card'), (179, 206, 'email'), (580, 603, 'url'), (223, 237, 'phone'), (664, 702, 'address'), (63, 75, 'company'), (274, 285, 'ssn')]"
+Casey Reid,"JCB 16 digit
+Jessica Deleon
+3578708435601079 06/29
+CVC: 565
+",qwilkerson@example.net,https://www.ward-clark.com/,+277 0853087428,"0616 Lawrence Falls
+West Kristen, RI 11340","Mccoy, Lamb and Wyatt",311-23-3362,"We have conducted a thorough review of the tax compliance practices followed by Mccoy, Lamb and Wyatt for the fiscal year ending March 31, 2023. Our examination included a detailed analysis of corporate tax returns, GST filings, and withholding tax submissions across all divisions. The review focused on ensuring compliance with the latest amendments in tax laws and regulations.
+
+    Corporate Tax Overview
+    The corporate tax computation for Mccoy, Lamb and Wyatt was cross-verified against the financial statements audited by our internal team. The tax liability was calculated considering various deductions under section 80C, 80D, and other relevant sections of the Income Tax Act. The total taxable income stood at INR 500 Crores, with an effective tax rate of 25%.
+
+    Key points include:
+
+    Depreciation Deductions: Claimed as per the Income Tax Act, aligned with the rates prescribed under Schedule II. The assets located at 0616 Lawrence Falls
+West Kristen, RI 11340 were correctly depreciated using the Written Down Value (WDV) method. The details of high-value assets have been corroborated with the asset register maintained at the corporate office.
+
+    Tax Credits: The company has utilized carry-forward losses from previous financial years to offset the current tax liability, reducing the net payable tax. The adjusted tax liability has been duly filed with the tax authorities.
+
+    Deductions: The deductions for contributions to the Employee Provident Fund (EPF) and Gratuity are in compliance with sections 80C and 80D. However, we noted a delay in the deposit of EPF contributions for some employees whose SSNs 311-23-3362 end with ‘4567’. This delay has been flagged, and a provision for potential interest and penalties has been recommended.
+
+    GST Compliance
+    The Goods and Services Tax (GST) compliance was reviewed in detail:
+
+    GST Payments: All GST payments were made on time except for minor discrepancies in the month of July. The shortfall of INR 2 Lakhs in GST payments for Mccoy, Lamb and Wyatt’s manufacturing unit at 0616 Lawrence Falls
+West Kristen, RI 11340 was rectified in subsequent months, with interest computed at 18% p.a.
+
+    Input Tax Credit (ITC): ITC claims were verified against the purchase invoices. The ITC related to capital goods purchased by the Research & Development (R&D) division were adequately accounted for. However, it was observed that certain invoices, particularly from vendors identified by the URL https://www.ward-clark.com/, were not uploaded on the GST portal within the stipulated time, leading to an ITC reversal.
+
+    Reconciliation: A reconciliation of GSTR-3B with GSTR-2A was performed, revealing minor mismatches which have been communicated to the concerned department. The finance team has been instructed to follow up with vendors whose SSNs 311-23-3362 match records ending in '7890' to ensure timely filing.
+
+    Withholding Tax (TDS)
+    Withholding tax (TDS) was analyzed across various payments made during the year:
+
+    Salaries: TDS on salaries was deducted as per Section 192 of the Income Tax Act. Employee details, including SSNs 311-23-3362, were cross-checked with the HR records. A mismatch was found in the TDS calculations for employees whose SSNs end in ‘1234’ due to incorrect consideration of their investment declarations.
+
+    Professional Fees: TDS under Section 194J was reviewed, with a specific focus on payments exceeding INR 30,000. One such transaction involving a payment to Casey Reid was identified where TDS was not deducted. The legal team has been notified, and a rectification process has been initiated.
+
+    Rent Payments: TDS on rent payments was calculated correctly, but it was observed that rent agreements for premises at 0616 Lawrence Falls
+West Kristen, RI 11340 lacked proper documentation. The agreements are currently being reviewed to ensure compliance.
+
+    Audit Recommendations
+    Based on our review, we recommend the following actions to mitigate tax risks:
+
+    Timely Payment of Taxes: Ensure that all taxes, including GST and TDS, are paid within the due dates to avoid interest and penalties. The finance team should regularly review the payment schedules, particularly for transactions involving large sums.
+
+    Documentation: Improve the documentation process, especially for transactions involving high-value assets and payments. Ensure that all contracts and agreements are updated and compliant with tax regulations.
+
+    Employee Training: Conduct training sessions for the finance and HR teams on the latest tax amendments and compliance requirements. Emphasize the importance of accurate TDS calculations and timely tax payments.
+
+    Automation of Processes: Consider implementing tax compliance software to automate GST reconciliation, TDS computation, and other tax-related processes. This will reduce manual errors and ensure adherence to compliance timelines.
+
+    Conclusion
+    We have attached a detailed report with the findings and recommendations. The finance team at Mccoy, Lamb and Wyatt should review this report and initiate the necessary actions. For any queries or further clarifications, please contact Casey Reid at qwilkerson@example.net or +277 0853087428. All physical correspondence can be directed to our office at 0616 Lawrence Falls
+West Kristen, RI 11340.
+
+    This review reflects our commitment to ensuring that Mccoy, Lamb and Wyatt remains compliant with all tax regulations. We appreciate your cooperation during the audit process and look forward to your prompt action on the recommendations.
+
+    ","[(3500, 3510, 'name'), (5184, 5194, 'name'), (5198, 5220, 'email'), (2481, 2508, 'url'), (5224, 5239, 'phone'), (940, 982, 'address'), (2067, 2109, 'address'), (3760, 3802, 'address'), (5302, 5344, 'address'), (80, 101, 'company'), (447, 468, 'company'), (2021, 2042, 'company'), (5042, 5063, 'company'), (5404, 5425, 'company'), (1640, 1651, 'ssn'), (2838, 2849, 'ssn'), (3137, 3148, 'ssn')]"
+Angelica Henderson,"Diners Club / Carte Blanche
+Julie Turner
+30262783566904 03/26
+CVC: 016
+",jensenwesley@example.org,https://www.williams-miller.org/,+97 3736089552,"05685 Tracy Keys Suite 599
+East Raven, UT 87962",Henderson-White,329-89-6721,"Dear Angelica Henderson, your recent transaction with Henderson-White using credit card Diners Club / Carte Blanche
+Julie Turner
+30262783566904 03/26
+CVC: 016
+ was successful. Please contact us at +97 3736089552 if you have any questions.","[(5, 23, 'name'), (88, 159, 'credit_card'), (197, 211, 'phone'), (54, 69, 'company')]"
+Kristen Olson,"Discover
+Susan Hall
+6506657031741310 12/30
+CVC: 223
+",monicaward@example.net,http://www.winters.com/,+79 0228807427,"1747 Benson Pike Apt. 729
+Lake Angeltown, IN 87215",Cunningham-Manning,319-85-2143,"To The Members of Cunningham-Manning,
+    Report on the audit of the Standalone Financial Statements
+    Key Audit Matters Auditors’ response to Key Audit Matters
+    Property, Plant & Equipment and Intangible Assets
+    There are areas where management judgement impacts the carrying value of property, plant and equipment, intangible assets and their respective depreciation/amortisation rates. These include the decision to capitalize or expense costs; the annual asset life review; the timeliness of the capitalization of assets and the use of management assumptions and estimates for the determination or the measurement and recognition criteria for assets retired from active use. Due to the materiality in the context of the Balance Sheet of the Company and the level of judgement and estimates required, we consider this to be an area of significance.
+    We assessed the controls in place over the fixed asset cycle, evaluated the appropriateness of the capitalization process, performed tests of details on costs capitalized, the timeliness of the capitalization of the assets and the de-recognition criteria for assets retired from active use. In performing these procedures, we reviewed the judgements made by management including the nature of underlying costs capitalized; determination of realizable value of the assets retired from active use; the appropriateness of asset lives applied in the calculation of depreciation/amortization; the useful lives of assets prescribed in Schedule II to the Act and the useful lives of certain assets as per the technical assessment of the management. We observed that the management has regularly reviewed the aforesaid judgements and there are no material changes.
+    Opinion
+    We have audited the accompanying standalone financial statements of Cunningham-Manning, which comprise the Balance Sheet as at March 31, 2023, the Statement of Profit and Loss (including Other Comprehensive Income), the Statement of Changes in Equity and the Statement of Cash Flows for the year then ended and notes to the standalone financial statements including a summary of significant accounting policies and other explanatory information in which are incorporated the financial statements for the year ended on that date audited by the Branch Auditors of the Company’s one Branch, namely Research & Development (R&D) division situated at 1747 Benson Pike Apt. 729
+Lake Angeltown, IN 87215. In our opinion and to the best of our information and according to the explanations given to us, the aforesaid standalone financial statements give the information required by the Companies Act, 2013 (the “Act”) in the manner so required and give a true and fair view in conformity with Indian Accounting Standards specified under section 133 of the Act read with the Companies (Indian Accounting Standards) Rules 2015, as amended and other accounting principles generally accepted in India, of the state of affairs of the Company as at March 31, 2023, and total comprehensive income (comprising of profit and other comprehensive income), changes in equity and its cash flows for the year ended on that date.
+    Basis for opinion
+    We conducted our audit of the standalone financial statements in accordance with the Standards on Auditing (SAs) specified under section 143(10) of the Act. Our responsibilities under those Standards are further described in the Auditors’ Responsibilities for the Audit of the standalone financial statements section of our report. We are independent of the Company in accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India (“ICAI”), together with the ethical requirements that are relevant to our audit of the standalone financial statements under the provisions of the Act and ""the Rules"" thereunder, and we have fulfilled our other ethical responsibilities in accordance with these requirements and the ICAI’s Code of Ethics. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion on the standalone financial statements.
+    Key audit matters
+    Key audit matters are those matters that, in our professional judgment, were of most significance in our audit of the standalone financial statements of the current period. These matters were addressed in the context of our audit of the standalone financial statements as a whole, and in forming our opinion thereon, and we do not provide a separate opinion on these matters. We have determined the matters described below to be the key audit matters to be communicated in our report.","[(2382, 2432, 'address'), (18, 36, 'company'), (1805, 1823, 'company')]"
+Amy Franco,"Mastercard
+Brittney Reynolds
+2582158737650919 07/33
+CVV: 612
+",christinebeasley@example.net,http://thompson.info/,+89 9596759492,"263 Brandy Meadow
+East Charleston, MO 44152",Bell-Klein,747-24-1737,"Following the annual compliance schedule, a thorough evaluation of the internal controls within Bell-Klein was conducted This document outlines the methodologies adopted, key findings, and recommendations for strengthening internal processes and ensuring regulatory compliance The objective of this review was to assess the effectiveness of the existing controls and identify potential areas for enhancement
+    The review process included both quantitative and qualitative assessments, leveraging advanced data analytics tools and direct observation techniques The methodology encompassed:
+    Risk Assessment:
+    Identification and prioritization of risk areas within the financial and operational domains
+    Deployment of risk management frameworks to evaluate the potential impact and likelihood of identified risks
+    Control Testing:
+    Execution of control tests to verify the functionality and effectiveness of control measures
+    Analysis of control gaps and deficiencies in critical areas
+    Stakeholder Interviews:
+    Conducting interviews with key personnel to gather insights on control environments and operational challenges
+    Evaluation of the awareness and understanding of control policies among staff
+    Several critical findings emerged from the review, indicating areas that require immediate attention and corrective actions:
+    Financial Control Deficiencies:
+    Inconsistent application of accounting policies leading to discrepancies in financial reporting
+    Lack of adequate documentation for significant financial transactions
+    Operational Control Gaps:
+    Inefficiencies in the procurement process resulting in unauthorized purchases
+    Insufficient monitoring of inventory levels causing stock variances
+    Compliance Shortcomings:
+    Non-compliance with internal audit recommendations from previous assessments
+    Delays in regulatory filings and updates
+    To address the identified deficiencies and enhance the control environment, the following actions are recommended:
+    Financial Controls:
+    Standardization of accounting procedures across all departments
+    Complementation of a centralized documentation system for financial transactions
+    Operational Controls:
+    Revision of the procurement policy to include stricter approval processes
+    Regular inventory audits to ensure accuracy and accountability
+    Compliance Enhancements:
+    Establishment of a compliance oversight committee to monitor adherence to audit recommendations
+    Timely updating and submission of regulatory documents
+    The review highlights the necessity for continuous improvement in internal controls to mitigate risks and ensure compliance The implementation of the recommended actions will significantly enhance the operational efficiency and financial integrity of Bell-Klein
+    Attached to this document are detailed reports and evidence supporting the findings and recommendations The Internal Compliance Unit is available for further discussions and clarifications
+    For any questions or clarifications regarding this document, please contact the Internal Compliance Unit at christinebeasley@examplenet or +89 9596759492 Physical correspondence can be directed to 263 Brandy Meadow
+East Charleston, MO 44152 Please also include the last four digits of your SSN: 747-24-1737
+    This document contains proprietary information of Bell-Klein. Unauthorized use or disclosure of the contents is strictly prohibited. All related communications should be directed to authorized personnel only.
+    Please acknowledge receipt of this document by providing the last four digits of your Mastercard
+Brittney Reynolds
+2582158737650919 07/33
+CVV: 612
+, your full name Amy Franco, and the associated http://thompson.info/ to our secure email. This step is crucial for maintaining the security and confidentiality of our internal review process.","[(3713, 3723, 'name'), (3635, 3696, 'credit_card'), (3744, 3765, 'url'), (3164, 3178, 'phone'), (3222, 3265, 'address'), (96, 106, 'company'), (2817, 2827, 'company'), (3386, 3396, 'company'), (3320, 3331, 'ssn')]"
+Monica Liu,"JCB 16 digit
+Sharon Young
+3542247098526672 02/33
+CVC: 125
+",matthewstewart@example.net,https://www.moore.info/,+91 3299423150,"18843 Williams Orchard Apt. 497
+West Michael, UT 66279","Mclean, Navarro and Mccall",120-19-2984,"The report for Mclean, Navarro and Mccall located at 18843 Williams Orchard Apt. 497
+West Michael, UT 66279 was submitted successfully. For further inquiries, reach out at matthewstewart@example.net.","[(172, 198, 'email'), (53, 107, 'address'), (15, 41, 'company')]"
+Karen Smith,"JCB 16 digit
+George Reyes
+3537684992243375 04/28
+CVC: 227
+",christian62@example.org,http://www.lowe.com/,+143 2806254516,"8021 Oneill Drive
+Arnoldshire, KY 83828","Little, Keith and Cooper",182-54-2540,The SSN 182-54-2540 associated with your account has been verified. Visit http://www.lowe.com/ for more details.,"[(74, 94, 'url'), (8, 19, 'ssn')]"
+Sergio Moyer,"Discover
+Brittney Rice
+6511883060632450 02/32
+CVC: 680
+",jameskaufman@example.org,https://warren.com/,+91 1946395133,"USS Rivera
+FPO AA 58139",Owens-Miller,005-32-7460,"To Whom It May Concern,
+
+    This letter is to confirm that Sergio Moyer, holding Social Security Number (SSN) 005-32-7460, residing at USS Rivera
+FPO AA 58139, has filed their tax returns for the fiscal year ending March 31, 2023. The tax filings have been processed under the IRS Tax Identification Number (TIN) associated with the company Owens-Miller.
+
+    The individual’s total income for the fiscal year amounted to $125,000, including salaries, bonuses, and other forms of income. The detailed breakdown of the income sources is as follows:
+
+    1. Salary from Owens-Miller: $100,000
+    2. Bonus and Incentives: $15,000
+    3. Other Income (Investments, Dividends, etc.): $10,000
+
+    The total federal tax liability for the year is $25,000, which has been fully paid by the taxpayer. The tax payments were made using the credit card ending in Discover
+Brittney Rice
+6511883060632450 02/32
+CVC: 680
+ and were processed through the IRS online payment portal. Please note that this tax statement is generated in accordance with the income tax laws applicable in the United States.
+
+    For any queries or further clarifications, you may contact Sergio Moyer at jameskaufman@example.org or +91 1946395133. Additional documents supporting the tax filings can be requested by visiting https://warren.com/.
+
+    This document is confidential and should be handled in accordance with data protection regulations to prevent unauthorized access to sensitive information.
+    ","[(60, 72, 'name'), (1152, 1164, 'name'), (853, 908, 'credit_card'), (1168, 1192, 'email'), (1289, 1308, 'url'), (1196, 1210, 'phone'), (136, 159, 'address'), (342, 354, 'company'), (569, 581, 'company'), (111, 122, 'ssn')]"
+Philip Martin,"JCB 15 digit
+Megan Smith
+180070573543811 07/32
+CVC: 268
+",shellyray@example.com,http://wilson-green.com/,+91 2043881070,"479 Taylor Key
+North Joshua, TN 42124","Rogers, Gillespie and Davis",507-31-5485,"Subject: Annual Tax Filing Confirmation for Fiscal Year 2023
+
+    Dear Philip Martin,
+
+    We are pleased to inform you that your tax return for the fiscal year ending March 31, 2023, has been successfully filed and processed by Rogers, Gillespie and Davis. The filing was completed using your Social Security Number (SSN) 507-31-5485, and the confirmation number is associated with the TIN 507-31-5485 registered under Rogers, Gillespie and Davis.
+
+    Your gross income for the year was reported as $150,000, which includes:
+
+    - Employment Income from Rogers, Gillespie and Davis: $120,000
+    - Capital Gains: $20,000
+    - Interest and Dividends: $10,000
+
+    The total tax due for the fiscal year was calculated at $30,000. This amount has been paid in full through a payment transaction completed on March 28, 2024, using the credit card ending in JCB 15 digit
+Megan Smith
+180070573543811 07/32
+CVC: 268
+. Your tax records indicate that you are eligible for a tax refund of $2,000, which will be credited to your bank account on file.
+
+    Please ensure that all records related to this tax filing, including the payment receipt, are stored securely. Should you require any further assistance or have questions about your tax return, please do not hesitate to contact our customer service department at shellyray@example.com or by calling +91 2043881070. You may also visit our website http://wilson-green.com/ for more information.
+
+    This statement is intended for the use of Philip Martin and contains sensitive information that must be kept confidential. Any unauthorized use, dissemination, or copying of this document is strictly prohibited.
+    ","[(71, 84, 'name'), (1489, 1502, 'name'), (857, 913, 'credit_card'), (1312, 1333, 'email'), (1395, 1419, 'url'), (1348, 1362, 'phone'), (229, 256, 'company'), (420, 447, 'company'), (557, 584, 'company'), (323, 334, 'ssn'), (391, 402, 'ssn')]"
+Laura Davis,"JCB 16 digit
+Amanda Mueller
+3530839482978685 06/34
+CVC: 124
+",brownstacey@example.org,http://www.anderson.com/,+86 8579650375,"630 Eugene Rest
+Juantown, HI 87811","Miller, Watson and Patel",308-93-3534,"To: Laura Davis
+    SSN: 308-93-3534
+    TIN: 308-93-3534
+    Address: 630 Eugene Rest
+Juantown, HI 87811
+
+    Subject: Confirmation of Tax Filing for FY 2023
+
+    Dear Laura Davis,
+
+    Your tax filing for the fiscal year ending March 31, 2023, has been successfully processed. The filing was conducted using your TIN 308-93-3534 registered under the IRS. Your total income for the fiscal year was reported as $175,000, comprising the following sources:
+
+    1. Salary from Miller, Watson and Patel: $140,000
+    2. Investment Income: $25,000
+    3. Other Earnings: $10,000
+
+    The total tax payable for this fiscal year was calculated at $35,000. The payment was made on March 25, 2024, using the credit card associated with the number ending in JCB 16 digit
+Amanda Mueller
+3530839482978685 06/34
+CVC: 124
+. Please retain this statement as proof of payment and tax compliance.
+
+    Should you need to amend any details or have inquiries, you can contact us at brownstacey@example.org or by phone at +86 8579650375. Additional information and related services can be accessed through http://www.anderson.com/.
+
+    Please note that this document contains confidential information, and unauthorized access or distribution is strictly prohibited. Keep this document in a secure location.
+    ","[(4, 15, 'name'), (169, 180, 'name'), (749, 809, 'credit_card'), (963, 986, 'email'), (1086, 1110, 'url'), (1002, 1016, 'phone'), (71, 105, 'address'), (475, 499, 'company'), (25, 36, 'ssn'), (46, 57, 'ssn'), (319, 330, 'ssn')]"
+Brian Kelly,"VISA 19 digit
+Matthew Gilbert
+4766901593635775782 02/35
+CVC: 124
+",evanswilliam@example.org,http://www.dyer.info/,+59 6559830870,"40006 Jessica Road
+New Michael, MO 24972",Roberts PLC,215-08-8365,"During the audit of the financial statements for Roberts PLC, it was observed that Mr. Brian Kelly, the Chief Financial Officer, approved the purchase of assets worth $500,000 on 40006 Jessica Road
+New Michael, MO 24972. The payment was processed through the credit card ending in VISA 19 digit
+Matthew Gilbert
+4766901593635775782 02/35
+CVC: 124
+. Mr. Brian Kelly's Social Security Number (SSN) is 215-08-8365. For any clarifications, please reach out to Mr. Brian Kelly at evanswilliam@example.org or contact him directly at +59 6559830870. Further details can be accessed at http://www.dyer.info/.","[(87, 98, 'name'), (352, 363, 'name'), (459, 470, 'name'), (281, 346, 'credit_card'), (474, 498, 'email'), (577, 598, 'url'), (526, 540, 'phone'), (179, 219, 'address'), (49, 60, 'company'), (398, 409, 'ssn')]"
+Michelle Arnold,"VISA 16 digit
+Garrett Mueller
+4241474065698589 04/29
+CVC: 925
+",katiewebb@example.net,http://williams.com/,+76 7957340240,"Unit 6768 Box 5449
+DPO AA 59192",Smith Inc,590-17-9351,"Customer Michelle Arnold from Smith Inc, located at Unit 6768 Box 5449
+DPO AA 59192, has submitted feedback regarding the recent transaction involving their credit card VISA 16 digit
+Garrett Mueller
+4241474065698589 04/29
+CVC: 925
+ They can be reached at katiewebb@examplenet or +76 7957340240 for further discussions The customer's Social Security Number (SSN) on file is 590-17-9351 The feedback was originally submitted through our website at http://williamscom/","[(9, 24, 'name'), (169, 231, 'credit_card'), (279, 293, 'phone'), (52, 83, 'address'), (30, 39, 'company'), (373, 384, 'ssn')]"
+Sean Gilbert,"Discover
+John Jackson
+6538887478464421 12/34
+CVC: 080
+",owood@example.net,http://gibbs-hodge.com/,+768 0211445948,"0737 Teresa Courts
+Lake Sarah, AS 46743",Gross PLC,740-49-6178,"This is a confirmation that the payment for the invoice number INV-409876535422 from Gross PLC has been successfully processed The payment was made using the credit card ending in Discover
+John Jackson
+6538887478464421 12/34
+CVC: 080
+ by Sean Gilbert The billing address on file is 0737 Teresa Courts
+Lake Sarah, AS 46743 The Social Security Number (SSN) for Sean Gilbert is 740-49-6178 Should you have any inquiries, you may contact Sean Gilbert via email at owood@examplenet or call +768 0211445948. For more information, visit http://gibbs-hodge.com/","[(238, 250, 'name'), (359, 371, 'name'), (434, 446, 'name'), (180, 234, 'credit_card'), (530, 553, 'url'), (485, 500, 'phone'), (282, 321, 'address'), (85, 94, 'company'), (375, 386, 'ssn')]"
+Jason Peterson,"American Express
+John Gonzalez
+378676963350286 08/30
+CID: 3350
+",andrew62@example.org,https://walker-adams.biz/,+15 1628793784,"23520 Emily Passage Apt. 113
+West Jeanette, AK 18837","Harris, Morales and Cooper",019-45-2373,"We regret to inform you that a security breach was detected on Harris, Morales and Cooper's systems, which may have exposed your personal information, including your name (Jason Peterson), email (andrew62@exampleorg), phone number (+15 1628793784), and Social Security Number (SSN) (019-45-2373) The breach was traced back to unauthorized access from IP address 192045 If you notice any suspicious activity on your credit card ending in American Express
+John Gonzalez
+378676963350286 08/30
+CID: 3350
+, please contact us immediately You can also check for updates on our security measures at https://walker-adamsbiz/ The compromised data was stored at our facility located at 23520 Emily Passage Apt. 113
+West Jeanette, AK 18837.","[(172, 186, 'name'), (437, 500, 'credit_card'), (232, 246, 'phone'), (675, 727, 'address'), (63, 89, 'company'), (283, 294, 'ssn')]"
+Mark Herman,"VISA 16 digit
+Lauren Brown
+4702378334678391 06/26
+CVC: 446
+",davidelliott@example.net,http://www.beck.com/,+91 0442659462,"957 Tammy Pass Apt. 902
+Johntown, MO 19283","Frye, Marsh and Wilson",217-19-9139,"Dear Mark Herman, thank you for creating a new account with Frye, Marsh and Wilson. Your registered email is davidelliott@example.net, your contact number is +91 0442659462, and your Social Security Number (SSN) is 217-19-9139. The account was set up using the billing address 957 Tammy Pass Apt. 902
+Johntown, MO 19283, and the primary credit card linked to the account ends in VISA 16 digit
+Lauren Brown
+4702378334678391 06/26
+CVC: 446
+. Please visit http://www.beck.com/ to verify your account and update any personal details. If you need assistance, contact our support team","[(5, 16, 'name'), (379, 438, 'credit_card'), (109, 133, 'email'), (453, 473, 'url'), (158, 172, 'phone'), (277, 319, 'address'), (60, 82, 'company'), (215, 226, 'ssn')]"
+Michael Jackson,"Diners Club / Carte Blanche
+Matthew Johnson
+38915806354671 10/34
+CVC: 809
+",daniel12@example.org,https://rivers.com/,+226 0372282177,"09767 Mark Loop
+Cruzton, IL 02289",Perez Group,899-75-0654,"This Service Contract between Perez Group and Michael Jackson was entered at 09767 Mark Loop
+Cruzton, IL 02289. The contract stipulates that all payments will be processed through the credit card provided by Michael Jackson, ending in Diners Club / Carte Blanche
+Matthew Johnson
+38915806354671 10/34
+CVC: 809
+. Michael Jackson's Social Security Number (SSN) is 899-75-0654. For further reference, correspondence will be sent to daniel12@example.org, and all communications will be conducted via +226 0372282177. The full contract details are available online at https://rivers.com/.","[(46, 61, 'name'), (208, 223, 'name'), (311, 326, 'name'), (235, 309, 'credit_card'), (428, 448, 'email'), (562, 581, 'url'), (495, 510, 'phone'), (77, 110, 'address'), (30, 41, 'company'), (361, 372, 'ssn')]"
+Brent Diaz,"Diners Club / Carte Blanche
+Isaac Lopez
+36338547789141 08/33
+CVC: 816
+",cmartin@example.com,http://davis-peck.com/,+448 1560071243,"2731 Bryant Motorway
+Edwardston, FL 20131",Obrien Group,284-29-9637,"Dear Brent Diaz, we have received your loan application at Obrien Group, and it is currently under review. Your application, submitted on 23/09/2008, includes personal details such as your home address (2731 Bryant Motorway
+Edwardston, FL 20131), email (cmartin@example.com), contact number (+448 1560071243), and Social Security Number (SSN) (284-29-9637). The loan amount requested will be credited to your account associated with the credit card ending in Diners Club / Carte Blanche
+Isaac Lopez
+36338547789141 08/33
+CVC: 816
+. Please check http://davis-peck.com/ for real-time updates on your application status.","[(5, 15, 'name'), (459, 529, 'credit_card'), (254, 273, 'email'), (544, 566, 'url'), (292, 307, 'phone'), (203, 244, 'address'), (59, 71, 'company'), (344, 355, 'ssn')]"
+Christopher Nash,"Discover
+James Faulkner
+6011641376250499 11/34
+CVC: 993
+",scott46@example.org,https://sanchez-guerra.com/,+52 6916549146,"51589 Weaver Plains
+West Tammy, IN 14136",Smith-Wheeler,215-44-3556,"Insurance claim #CLM9076109877 has been initiated by Christopher Nash for Smith-Wheeler. The claim, associated with the address 51589 Weaver Plains
+West Tammy, IN 14136, will be processed through the credit card ending in Discover
+James Faulkner
+6011641376250499 11/34
+CVC: 993
+. Our claims department may reach out to you at +52 6916549146 or via email at scott46@example.org for additional information. Christopher Nash's Social Security Number (SSN) is 215-44-3556. Claim details are available online at https://sanchez-guerra.com/.","[(53, 69, 'name'), (405, 421, 'name'), (222, 278, 'credit_card'), (357, 376, 'email'), (507, 534, 'url'), (326, 340, 'phone'), (128, 168, 'address'), (74, 87, 'company'), (456, 467, 'ssn')]"
+Taylor Gamble,"Diners Club / Carte Blanche
+Pamela Wells
+38362417435864 05/30
+CVC: 556
+",jonathangilbert@example.net,http://hess.com/,+47 4127078694,"4129 Whitaker Villages Apt. 353
+Port Donaldborough, SD 67706","Evans, Stone and Golden",272-93-4971,"We are pleased to welcome Taylor Gamble to Evans, Stone and Golden As part of the onboarding process, we have registered your personal details, including your residential address (4129 Whitaker Villages Apt 353
+Port Donaldborough, SD 67706), contact number (+47 4127078694), email (jonathangilbert@examplenet), and Social Security Number (SSN) (272-93-4971). Your corporate credit card, ending in Diners Club / Carte Blanche
+Pamela Wells
+38362417435864 05/30
+CVC: 556
+, will be issued within the next five business days. For company policies and other relevant information, please visit http://hess.com/.","[(26, 39, 'name'), (397, 468, 'credit_card'), (587, 603, 'url'), (258, 272, 'phone'), (43, 66, 'company'), (345, 356, 'ssn')]"
+Christopher Lee,"VISA 16 digit
+Abigail Smith
+4215311620142103 02/33
+CVC: 306
+",michaelachung@example.com,http://barrera.com/,+19 6106418687,"82133 James Land Apt. 574
+Fernandezberg, CO 66313","Morales, Martin and Foster",528-72-0758,"Dear Christopher Lee, your subscription with Morales, Martin and Foster is up for renewal. The subscription associated with the email michaelachung@example.com, phone number +19 6106418687, and billing address 82133 James Land Apt. 574
+Fernandezberg, CO 66313 will automatically renew using your credit card ending in VISA 16 digit
+Abigail Smith
+4215311620142103 02/33
+CVC: 306
+. Your Social Security Number (SSN) on file is 528-72-0758. To manage your subscription or for more details, please visit http://barrera.com/. If you need to update your payment information, contact our support team.During the routine financial audit for Morales, Martin and Foster, it was discovered that Mr. Christopher Lee, serving as the CFO, authorized the acquisition of assets totaling $500,000. The transaction occurred at 82133 James Land Apt. 574
+Fernandezberg, CO 66313 and was paid for using the credit card ending in VISA 16 digit
+Abigail Smith
+4215311620142103 02/33
+CVC: 306
+. Mr. Christopher Lee is identified by the Social Security Number (SSN) 528-72-0758. For additional details, Mr. Christopher Lee can be contacted at michaelachung@example.com or via phone at +19 6106418687. Further documentation can be found on our website at http://barrera.com/","[(5, 20, 'name'), (688, 703, 'name'), (974, 989, 'name'), (1081, 1096, 'name'), (318, 378, 'credit_card'), (908, 968, 'credit_card'), (134, 159, 'email'), (1117, 1142, 'email'), (500, 519, 'url'), (1228, 1247, 'url'), (174, 188, 'phone'), (1159, 1173, 'phone'), (210, 259, 'address'), (809, 858, 'address'), (45, 71, 'company'), (633, 659, 'company'), (425, 436, 'ssn'), (1040, 1051, 'ssn')]"
+Kimberly Barajas,"VISA 16 digit
+Betty Williams
+4848851506463466 08/30
+CVC: 339
+",diaztyrone@example.org,http://www.torres.net/,+91 3505994533,"6687 Russell Dale
+New Tinastad, VT 72511",Dunn Inc,781-71-7947,"Customer feedback has been received from Kimberly Barajas representing Dunn Inc, located at 6687 Russell Dale
+New Tinastad, VT 72511. The feedback pertains to a transaction processed through their credit card ending in VISA 16 digit
+Betty Williams
+4848851506463466 08/30
+CVC: 339
+. You can reach out to Kimberly Barajas for more information at diaztyrone@example.org or +91 3505994533. The SSN associated with the customer's profile is 781-71-7947. The feedback submission was completed through our online portal at http://www.torres.net/.","[(41, 57, 'name'), (303, 319, 'name'), (219, 280, 'credit_card'), (344, 366, 'email'), (516, 538, 'url'), (370, 384, 'phone'), (92, 132, 'address'), (71, 79, 'company'), (436, 447, 'ssn')]"
+Joshua Robertson,"Mastercard
+Kayla Carter
+2637666309405582 03/26
+CVV: 842
+",pdonovan@example.org,http://sheppard.com/,+91 8427728866,"477 David Oval Suite 552
+Lake John, TN 69084",Paul and Sons,402-34-9063,"We hereby confirm that the payment for invoice INV-12345 issued by Paul and Sons has been successfully completed. The payment was facilitated by Joshua Robertson using the credit card ending in Mastercard
+Kayla Carter
+2637666309405582 03/26
+CVV: 842
+. The billing address linked to the payment is 477 David Oval Suite 552
+Lake John, TN 69084. The associated SSN for Joshua Robertson is 402-34-9063. For inquiries, please contact Joshua Robertson at pdonovan@example.org or by phone at +91 8427728866. Visit http://sheppard.com/ for further details","[(145, 161, 'name'), (366, 382, 'name'), (429, 445, 'name'), (194, 250, 'credit_card'), (449, 469, 'email'), (507, 527, 'url'), (485, 499, 'phone'), (297, 341, 'address'), (67, 80, 'company'), (386, 397, 'ssn')]"
+Andrea Mason,"Mastercard
+Amanda Davis
+2436190217954048 02/34
+CVV: 223
+",heather75@example.org,https://www.ayala.com/,+91 9593590020,"USS Harris
+FPO AE 72538",Lopez LLC,392-41-8953,"A security incident has been detected on the systems of Lopez LLC, potentially compromising your personal data, including your name (Andrea Mason), email (heather75@exampleorg), phone number (+91 9593590020), and SSN (392-41-8953) The breach was linked to an unauthorized access attempt traced to IP address If you observe any suspicious activity on your credit card ending in Mastercard
+Amanda Davis
+2436190217954048 02/34
+CVV: 223
+, notify us immediately Updates on the situation will be posted at https://wwwayala.com/. The compromised data was stored at our facility located at USS Harris
+FPO AE 72538","[(133, 145, 'name'), (377, 433, 'credit_card'), (192, 206, 'phone'), (582, 605, 'address'), (56, 65, 'company'), (218, 229, 'ssn')]"
+Eddie Clark,"VISA 13 digit
+Gina Cox
+4350345741719 08/27
+CVC: 170
+",tcox@example.org,https://bryant.org/,+94 0149449271,"9243 Garcia Ways Apt. 536
+Michaelmouth, DC 74241",Hill-Richards,246-72-5272,"Dear Eddie Clark, we are pleased to confirm the creation of your new account with Hill-Richards Your registered email address is tcox@exampleorg, and your contact number is +94 0149449271 The account was set up using your billing address 9243 Garcia Ways Apt 536
+Michaelmouth, DC 74241 and is linked to a credit card ending in VISA 13 digit
+Gina Cox
+4350345741719 08/27
+CVC: 170
+ Your Social Security Number (SSN) is 246-72-5272. Please visit https://bryant.org/ to verify your account and update any personal information. If you require assistance, our support team is available to help.","[(5, 16, 'name'), (327, 379, 'credit_card'), (443, 462, 'url'), (173, 187, 'phone'), (82, 95, 'company'), (417, 428, 'ssn')]"
+Eric Collins,"VISA 16 digit
+Julie Smith
+4553397759750329 08/29
+CVC: 724
+",johnsonlinda@example.com,http://marshall.com/,+06 4863254730,"3143 Holmes Drive
+Oliviaborough, NY 37047","Jones, Crosby and Santos",652-56-2136,"This agreement between Jones, Crosby and Santos and Eric Collins was formalized at 3143 Holmes Drive
+Oliviaborough, NY 37047. Under the terms of the contract, all payments will be processed via the credit card provided by Eric Collins, ending in VISA 16 digit
+Julie Smith
+4553397759750329 08/29
+CVC: 724
+. Eric Collins's Social Security Number (SSN) is 652-56-2136. All correspondence will be directed to johnsonlinda@example.com, and further communication can be made via +06 4863254730. Full contract details are accessible online at http://marshall.com/","[(52, 64, 'name'), (222, 234, 'name'), (306, 318, 'name'), (246, 304, 'credit_card'), (405, 429, 'email'), (536, 556, 'url'), (473, 487, 'phone'), (83, 124, 'address'), (23, 47, 'company'), (353, 364, 'ssn')]"
+Sharon Ford,"Diners Club / Carte Blanche
+Erin Cook
+36578439998082 02/34
+CVC: 647
+",wrivers@example.net,https://simmons-cohen.info/,+37 8084820544,"93742 Nicole Falls
+South Lori, TN 62695","Peck, Kline and Henderson",388-04-6836,"Dear Sharon Ford, your recent loan application at Peck, Kline and Henderson is currently under review. The application, submitted on 09/12/2020, includes your home address (93742 Nicole Falls
+South Lori, TN 62695), email (wrivers@example.net), phone number (+37 8084820544), and SSN (388-04-6836). The requested loan amount will be credited to the account linked to the credit card ending in Diners Club / Carte Blanche
+Erin Cook
+36578439998082 02/34
+CVC: 647
+. Check https://simmons-cohen.info/ for real-time updates on your application status","[(5, 16, 'name'), (392, 460, 'credit_card'), (222, 241, 'email'), (468, 495, 'url'), (258, 272, 'phone'), (173, 212, 'address'), (50, 75, 'company'), (284, 295, 'ssn')]"
+Andrew Golden,"Maestro
+Sean King
+572852199916 08/33
+CVV: 627
+",roberto71@example.com,https://lambert-campbell.info/,+91 2359679446,"48932 Richardson Lights Suite 201
+Mistystad, CA 23960",Wright-Sandoval,883-27-6069,"Insurance claim #CLM0098 has been initiated by Andrew Golden with Wright-Sandoval The claim, related to the address 48932 Richardson Lights Suite 201
+Mistystad, CA 23960, will be processed using the credit card ending in Maestro
+Sean King
+572852199916 08/33
+CVV: 627
+ Our claims department may contact you at +91 2359679446 or roberto71@examplecom for further details The SSN associated with Andrew Golden is 883-27-6069 Claim details can be accessed at https://lambert-campbell.info/.","[(47, 60, 'name'), (392, 405, 'name'), (221, 267, 'credit_card'), (454, 484, 'url'), (309, 323, 'phone'), (116, 169, 'address'), (66, 81, 'company'), (409, 420, 'ssn')]"
+Daniel Baker,"Mastercard
+Bruce Blair
+2534438197812194 10/25
+CVV: 995
+",kathryn89@example.org,https://walker-taylor.net/,+988 9504688639,"74663 Frank Burg
+East Jerry, OH 39358","Obrien, Frazier and Hanson",441-66-8979,"We are excited to welcome Daniel Baker to Obrien, Frazier and Hanson. As part of your onboarding, we have registered your personal details, including your home address (74663 Frank Burg
+East Jerry, OH 39358), contact number (+988 9504688639), email (kathryn89@example.org), and SSN (441-66-8979). Your corporate credit card, ending in Mastercard
+Bruce Blair
+2534438197812194 10/25
+CVV: 995
+, will be issued shortly. For more information on company policies, please visit https://walker-taylor.net/.","[(26, 38, 'name'), (335, 390, 'credit_card'), (250, 271, 'email'), (471, 497, 'url'), (225, 240, 'phone'), (169, 206, 'address'), (42, 68, 'company'), (283, 294, 'ssn')]"
+Michael Downs,"Diners Club / Carte Blanche
+Felicia Molina
+30337475590865 12/31
+CVC: 383
+",william11@example.org,https://davis.org/,+88 6510190422,"5642 Edwards Course
+Gallaghershire, WV 31836","Perry, Williams and Benton",549-01-7283,"Dear Michael Downs, your subscription with Perry, Williams and Benton is approaching its renewal date The subscription linked to the email william11@exampleorg, phone number +88 6510190422, and billing address 5642 Edwards Course
+Gallaghershire, WV 31836 will automatically renew using the credit card ending in Diners Club / Carte Blanche
+Felicia Molina
+30337475590865 12/31
+CVC: 383
+. The SSN on file for this account is 549-01-7283. To manage your subscription or update payment details, visit https://davis.org/. If you need further assistance, please contact our support team.","[(5, 18, 'name'), (312, 385, 'credit_card'), (497, 515, 'url'), (174, 188, 'phone'), (210, 254, 'address'), (43, 69, 'company'), (423, 434, 'ssn')]"
+Anthony Dyer,"Diners Club / Carte Blanche
+Kayla Kidd
+30547674367291 08/34
+CVC: 143
+",pjohnson@example.net,http://newman.com/,+540 1207820391,"292 Christopher Gardens Apt. 911
+Marilynville, MO 83926",Bond PLC,408-74-2792,"During the audit of the financial statements for Bond PLC, it was observed that Mr Anthony Dyer, the Chief Financial Officer, approved the purchase of assets worth $500,000 on 292 Christopher Gardens Apt 911
+Marilynville, MO 83926 The payment was processed through the credit card ending in Diners Club / Carte Blanche
+Kayla Kidd
+30547674367291 08/34
+CVC: 143
+ Mr Anthony Dyer's Social Security Number (SSN) is 408-74-2792 For any clarifications, please reach out to Mr Anthony Dyer at pjohnson@examplenet or contact him directly at +540 1207820391 Further details can be accessed at http://newmancom/","[(83, 95, 'name'), (364, 376, 'name'), (470, 482, 'name'), (291, 360, 'credit_card'), (533, 548, 'phone'), (49, 57, 'company'), (411, 422, 'ssn')]"
+Jeffrey Burgess,"VISA 16 digit
+Joseph Freeman
+4815148621506215 12/33
+CVC: 806
+",amarsh@example.net,https://www.mcmillan.com/,+691 0904523543,"627 Norman Station Apt. 339
+North Dana, WI 53060","Curtis, Johnson and Hayes",793-84-8244,"Customer Jeffrey Burgess from Curtis, Johnson and Hayes, located at 627 Norman Station Apt. 339
+North Dana, WI 53060, has submitted feedback regarding the recent transaction involving their credit card VISA 16 digit
+Joseph Freeman
+4815148621506215 12/33
+CVC: 806
+. They can be reached at amarsh@example.net or +691 0904523543 for further discussions. The customer's Social Security Number (SSN) on file is 793-84-8244. The feedback was originally submitted through our website at https://www.mcmillan.com/.","[(9, 24, 'name'), (202, 263, 'credit_card'), (288, 306, 'email'), (480, 505, 'url'), (310, 325, 'phone'), (68, 116, 'address'), (30, 55, 'company'), (406, 417, 'ssn')]"
+Dylan Stewart,"Mastercard
+Terri Mccall
+2223133701972438 10/34
+CVV: 604
+",cstephens@example.org,https://poole.org/,+91 8869558886,"29915 Christie Trafficway
+South Latoyafurt, CA 93816",Butler and Sons,424-31-5878,"This is a confirmation that the payment for the invoice number INV-3066 from Butler and Sons has been successfully processed. The payment was made using the credit card ending in Mastercard
+Terri Mccall
+2223133701972438 10/34
+CVV: 604
+ by Dylan Stewart. The billing address on file is 29915 Christie Trafficway
+South Latoyafurt, CA 93816. The Social Security Number (SSN) for Dylan Stewart is 424-31-5878. Should you have any inquiries, you may contact Dylan Stewart via email at cstephens@example.org or call +91 8869558886. For more information, visit https://poole.org/.","[(239, 252, 'name'), (376, 389, 'name'), (453, 466, 'name'), (179, 235, 'credit_card'), (480, 501, 'email'), (554, 572, 'url'), (510, 524, 'phone'), (285, 337, 'address'), (77, 92, 'company'), (393, 404, 'ssn')]"
+Kenneth Santos,"American Express
+Lisa Edwards
+340093994753360 10/27
+CID: 4051
+",annbrooks@example.net,https://www.stewart.net/,+77 2683415851,"268 Macdonald Burg
+North Jasonmouth, AL 48532",Conway PLC,672-87-0104,"We regret to inform you that a security breach was detected on Conway PLC's systems, which may have exposed your personal information, including your name (Kenneth Santos), email (annbrooks@examplenet), phone number (+77 2683415851), and Social Security Number (SSN) (672-87-0104) The breach was traced back to unauthorized access from IP address 1902299 If you notice any suspicious activity on your credit card ending in American Express
+Lisa Edwards
+340093994753360 10/27
+CID: 4051
+, please contact us immediately You can also check for updates on our security measures at https://wwwstewartnet/ The compromised data was stored at our facility located at 268 Macdonald Burg
+North Jasonmouth, AL 48532.","[(156, 170, 'name'), (423, 485, 'credit_card'), (217, 231, 'phone'), (658, 703, 'address'), (63, 73, 'company'), (268, 279, 'ssn')]"
+Todd Robinson,"Mastercard
+Christopher Hahn
+2238535936632145 08/34
+CVV: 643
+",rodriguezkelsey@example.org,http://phillips.com/,+50 4239723284,"33906 Jackson Walk Suite 627
+North Kathystad, PR 36184",Sherman and Sons,333-86-3433,"We have conducted a thorough review of the tax compliance practices followed by Sherman and Sons for the fiscal year ending March 31, 2023 Our examination included a detailed analysis of corporate tax returns, GST filings, and withholding tax submissions across all divisions The review focused on ensuring compliance with the latest amendments in tax laws and regulations
+
+    Corporate Tax Overview
+    The corporate tax computation for Sherman and Sons was cross-verified against the financial statements audited by our internal team The tax liability was calculated considering various deductions under section 80C, 80D, and other relevant sections of the Income Tax Act The total taxable income stood at INR 500 Crores, with an effective tax rate of 25%
+
+    Key points include:
+
+    Depreciation Deductions: Claimed as per the Income Tax Act, aligned with the rates prescribed under Schedule II The assets located at 33906 Jackson Walk Suite 627
+North Kathystad, PR 36184 were correctly depreciated using the Written Down Value (WDV) method The details of high-value assets have been corroborated with the asset register maintained at the corporate office
+
+    Tax Credits: The company has utilized carry-forward losses from previous financial years to offset the current tax liability, reducing the net payable tax The adjusted tax liability has been duly filed with the tax authorities
+
+    Deductions: The deductions for contributions to the Employee Provident Fund (EPF) and Gratuity are in compliance with sections 80C and 80D However, we noted a delay in the deposit of EPF contributions for some employees whose SSNs 333-86-3433 end with ‘4567’ This delay has been flagged, and a provision for potential interest and penalties has been recommended
+
+    GST Compliance
+    The Goods and Services Tax (GST) compliance was reviewed in detail:
+
+    GST Payments: All GST payments were made on time except for minor discrepancies in the month of July The shortfall of INR 2 Lakhs in GST payments for Sherman and Sons’s manufacturing unit at 33906 Jackson Walk Suite 627
+North Kathystad, PR 36184 was rectified in subsequent months, with interest computed at 18% pa
+
+    Input Tax Credit (ITC): ITC claims were verified against the purchase invoices The ITC related to capital goods purchased by the Research & Development (R&D) division were adequately accounted for However, it was observed that certain invoices, particularly from vendors identified by the URL http://phillipscom/, were not uploaded on the GST portal within the stipulated time, leading to an ITC reversal
+
+    Reconciliation: A reconciliation of GSTR-3B with GSTR-2A was performed, revealing minor mismatches which have been communicated to the concerned department The finance team has been instructed to follow up with vendors whose SSNs 333-86-3433 match records ending in '7890' to ensure timely filing
+
+    Withholding Tax (TDS)
+    Withholding tax (TDS) was analyzed across various payments made during the year:
+
+    Salaries: TDS on salaries was deducted as per Section 192 of the Income Tax Act Employee details, including SSNs 333-86-3433, were cross-checked with the HR records A mismatch was found in the TDS calculations for employees whose SSNs end in ‘1234’ due to incorrect consideration of their investment declarations
+
+    Professional Fees: TDS under Section 194J was reviewed, with a specific focus on payments exceeding INR 30,000 One such transaction involving a payment to Todd Robinson was identified where TDS was not deducted. The legal team has been notified, and a rectification process has been initiated.
+
+    Rent Payments: TDS on rent payments was calculated correctly, but it was observed that rent agreements for premises at 33906 Jackson Walk Suite 627
+North Kathystad, PR 36184 lacked proper documentation. The agreements are currently being reviewed to ensure compliance.
+
+    Audit Recommendations
+    Based on our review, we recommend the following actions to mitigate tax risks:
+
+    Timely Payment of Taxes: Ensure that all taxes, including GST and TDS, are paid within the due dates to avoid interest and penalties. The finance team should regularly review the payment schedules, particularly for transactions involving large sums.
+
+    Documentation: Improve the documentation process, especially for transactions involving high-value assets and payments. Ensure that all contracts and agreements are updated and compliant with tax regulations.
+
+    Employee Training: Conduct training sessions for the finance and HR teams on the latest tax amendments and compliance requirements. Emphasize the importance of accurate TDS calculations and timely tax payments.
+
+    Automation of Processes: Consider implementing tax compliance software to automate GST reconciliation, TDS computation, and other tax-related processes. This will reduce manual errors and ensure adherence to compliance timelines.
+
+    Conclusion
+    We have attached a detailed report with the findings and recommendations. The finance team at Sherman and Sons should review this report and initiate the necessary actions. For any queries or further clarifications, please contact Todd Robinson at rodriguezkelsey@example.org or +50 4239723284. All physical correspondence can be directed to our office at 33906 Jackson Walk Suite 627
+North Kathystad, PR 36184.
+
+    This review reflects our commitment to ensuring that Sherman and Sons remains compliant with all tax regulations. We appreciate your cooperation during the audit process and look forward to your prompt action on the recommendations.
+
+    ","[(3475, 3488, 'name'), (5169, 5182, 'name'), (5186, 5213, 'email'), (5217, 5231, 'phone'), (923, 977, 'address'), (2049, 2103, 'address'), (3738, 3792, 'address'), (5294, 5348, 'address'), (80, 96, 'company'), (439, 455, 'company'), (2008, 2024, 'company'), (5032, 5048, 'company'), (5408, 5424, 'company'), (1630, 1641, 'ssn'), (2818, 2829, 'ssn'), (3115, 3126, 'ssn')]"
+Vanessa Welch,"Discover
+Nicole Stewart
+6011906166420945 03/30
+CVC: 224
+",lutztroy@example.com,http://www.diaz.com/,+14 8352001421,"722 Richard Junctions Apt. 643
+New Nancytown, NC 49428",Gomez LLC,409-22-9693,"Dear Vanessa Welch, your recent transaction with Gomez LLC using credit card Discover
+Nicole Stewart
+6011906166420945 03/30
+CVC: 224
+ was successful Please contact us at +14 8352001421 if you have any questions","[(5, 18, 'name'), (77, 133, 'credit_card'), (170, 184, 'phone'), (49, 58, 'company')]"
+Paul Lopez,"Diners Club / Carte Blanche
+Mark Cohen
+30125074039917 06/35
+CVC: 626
+",wpearson@example.org,https://ramirez.org/,+91 1099092915,"10113 William Ways
+South Michaelshire, UT 45814",Molina-Collins,134-43-6580,"To The Members of Molina-Collins,
+    Report on the audit of the Standalone Financial Statements
+    Key Audit Matters Auditors’ response to Key Audit Matters
+    Property, Plant & Equipment and Intangible Assets
+    There are areas where management judgement impacts the carrying value of property, plant and equipment, intangible assets and their respective depreciation/amortisation rates These include the decision to capitalize or expense costs; the annual asset life review; the timeliness of the capitalization of assets and the use of management assumptions and estimates for the determination or the measurement and recognition criteria for assets retired from active use Due to the materiality in the context of the Balance Sheet of the Company and the level of judgement and estimates required, we consider this to be an area of significance
+    We assessed the controls in place over the fixed asset cycle, evaluated the appropriateness of the capitalization process, performed tests of details on costs capitalized, the timeliness of the capitalization of the assets and the de-recognition criteria for assets retired from active use In performing these procedures, we reviewed the judgements made by management including the nature of underlying costs capitalized; determination of realizable value of the assets retired from active use; the appropriateness of asset lives applied in the calculation of depreciation/amortization; the useful lives of assets prescribed in Schedule II to the Act and the useful lives of certain assets as per the technical assessment of the management We observed that the management has regularly reviewed the aforesaid judgements and there are no material changes
+    Opinion
+    We have audited the accompanying standalone financial statements of Molina-Collins, which comprise the Balance Sheet as at March 31, 2023, the Statement of Profit and Loss (including Other Comprehensive Income), the Statement of Changes in Equity and the Statement of Cash Flows for the year then ended and notes to the standalone financial statements including a summary of significant accounting policies and other explanatory information in which are incorporated the financial statements for the year ended on that date audited by the Branch Auditors of the Company’s one Branch, namely Research & Development (R&D) division situated at 10113 William Ways
+South Michaelshire, UT 45814 In our opinion and to the best of our information and according to the explanations given to us, the aforesaid standalone financial statements give the information required by the Companies Act, 2013 (the “Act”) in the manner so required and give a true and fair view in conformity with Indian Accounting Standards specified under section 133 of the Act read with the Companies (Indian Accounting Standards) Rules 2015, as amended and other accounting principles generally accepted in India, of the state of affairs of the Company as at March 31, 2023, and total comprehensive income (comprising of profit and other comprehensive income), changes in equity and its cash flows for the year ended on that date
+    Basis for opinion
+    We conducted our audit of the standalone financial statements in accordance with the Standards on Auditing (SAs) specified under section 143(10) of the Act Our responsibilities under those Standards are further described in the Auditors’ Responsibilities for the Audit of the standalone financial statements section of our report We are independent of the Company in accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India (“ICAI”), together with the ethical requirements that are relevant to our audit of the standalone financial statements under the provisions of the Act and ""the Rules"" thereunder, and we have fulfilled our other ethical responsibilities in accordance with these requirements and the ICAI’s Code of Ethics We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion on the standalone financial statements
+    Key audit matters
+    Key audit matters are those matters that, in our professional judgment, were of most significance in our audit of the standalone financial statements of the current period These matters were addressed in the context of our audit of the standalone financial statements as a whole, and in forming our opinion thereon, and we do not provide a separate opinion on these matters We have determined the matters described below to be the key audit matters to be communicated in our report","[(2368, 2415, 'address'), (18, 32, 'company'), (1795, 1809, 'company')]"
+Linda Allen,"VISA 16 digit
+Joseph Tyler
+4021123249098853 11/34
+CVC: 334
+",harrisrachel@example.com,http://www.reid.com/,+712 8293293402,"10648 Sharon Dale
+New Kimberlyborough, MO 19516",Gordon PLC,021-73-7354,"Following the annual compliance schedule, a thorough evaluation of the internal controls within Gordon PLC was conducted. This document outlines the methodologies adopted, key findings, and recommendations for strengthening internal processes and ensuring regulatory compliance. The objective of this review was to assess the effectiveness of the existing controls and identify potential areas for enhancement.
+    The review process included both quantitative and qualitative assessments, leveraging advanced data analytics tools and direct observation techniques. The methodology encompassed:
+    Risk Assessment:
+    Identification and prioritization of risk areas within the financial and operational domains
+    Deployment of risk management frameworks to evaluate the potential impact and likelihood of identified risks
+    Control Testing:
+    Execution of control tests to verify the functionality and effectiveness of control measures
+    Analysis of control gaps and deficiencies in critical areas
+    Stakeholder Interviews:
+    Conducting interviews with key personnel to gather insights on control environments and operational challenges
+    Evaluation of the awareness and understanding of control policies among staff
+    Several critical findings emerged from the review, indicating areas that require immediate attention and corrective actions:
+    Financial Control Deficiencies:
+    Inconsistent application of accounting policies leading to discrepancies in financial reporting
+    Lack of adequate documentation for significant financial transactions
+    Operational Control Gaps:
+    Inefficiencies in the procurement process resulting in unauthorized purchases
+    Insufficient monitoring of inventory levels causing stock variances
+    Compliance Shortcomings:
+    Non-compliance with internal audit recommendations from previous assessments
+    Delays in regulatory filings and updates
+    To address the identified deficiencies and enhance the control environment, the following actions are recommended:
+    Financial Controls:
+    Standardization of accounting procedures across all departments
+    Complementation of a centralized documentation system for financial transactions
+    Operational Controls:
+    Revision of the procurement policy to include stricter approval processes
+    Regular inventory audits to ensure accuracy and accountability
+    Compliance Enhancements:
+    Establishment of a compliance oversight committee to monitor adherence to audit recommendations
+    Timely updating and submission of regulatory documents
+    The review highlights the necessity for continuous improvement in internal controls to mitigate risks and ensure compliance. The implementation of the recommended actions will significantly enhance the operational efficiency and financial integrity of Gordon PLC
+    Attached to this document are detailed reports and evidence supporting the findings and recommendations. The Internal Compliance Unit is available for further discussions and clarifications
+    For any questions or clarifications regarding this document, please contact the Internal Compliance Unit at harrisrachel@example.com or +712 8293293402. Physical correspondence can be directed to 10648 Sharon Dale
+New Kimberlyborough, MO 19516. Please also include the last four digits of your SSN: 021-73-7354.
+    This document contains proprietary information of Gordon PLC. Unauthorized use or disclosure of the contents is strictly prohibited. All related communications should be directed to authorized personnel only.
+    Please acknowledge receipt of this document by providing the last four digits of your VISA 16 digit
+Joseph Tyler
+4021123249098853 11/34
+CVC: 334
+, your full name Linda Allen, and the associated http://www.reid.com/ to our secure email. This step is crucial for maintaining the security and confidentiality of our internal review process.","[(3722, 3733, 'name'), (3646, 3705, 'credit_card'), (3139, 3163, 'email'), (3754, 3774, 'url'), (3167, 3182, 'phone'), (3227, 3274, 'address'), (96, 106, 'company'), (2822, 2832, 'company'), (3397, 3407, 'company'), (3330, 3341, 'ssn')]"
+Andrew Clayton,"VISA 16 digit
+Michael Hunt
+4832588835581612 04/28
+CVC: 894
+",kathleen50@example.com,https://www.horton.com/,+079 6441764939,"870 John Route
+Matthewmouth, DC 66407",West Ltd,556-32-8365,"The report for West Ltd located at 870 John Route
+Matthewmouth, DC 66407 was submitted successfully. For further inquiries, reach out at kathleen50@example.com.","[(137, 159, 'email'), (35, 72, 'address'), (15, 23, 'company')]"
+Monica Thompson,"JCB 16 digit
+Eric Newman
+3502328529134449 06/26
+CVC: 192
+",riveratimothy@example.net,https://thompson.biz/,+547 2242444827,"52358 Paul Run
+East Richardborough, DC 57141",Smith-Long,536-04-3211,The SSN 536-04-3211 associated with your account has been verified. Visit https://thompson.biz/ for more details.,"[(74, 95, 'url'), (8, 19, 'ssn')]"
+Kristin Hahn,"Diners Club / Carte Blanche
+Marcus Gray
+30103603531274 12/34
+CVC: 426
+",gregory87@example.net,http://moreno.com/,+91 7391250424,"1278 Hernandez Turnpike
+Johnland, FL 54975",Flores Ltd,169-09-5669,"To Whom It May Concern,
+
+    This letter is to confirm that Kristin Hahn, holding Social Security Number (SSN) 169-09-5669, residing at 1278 Hernandez Turnpike
+Johnland, FL 54975, has filed their tax returns for the fiscal year ending March 31, 2023 The tax filings have been processed under the IRS Tax Identification Number (TIN) associated with the company Flores Ltd.
+
+    The individual’s total income for the fiscal year amounted to $125,000, including salaries, bonuses, and other forms of income. The detailed breakdown of the income sources is as follows:
+
+    1. Salary from Flores Ltd: $100,000
+    2. Bonus and Incentives: $15,000
+    3. Other Income (Investments, Dividends, etc.): $10,000
+
+    The total federal tax liability for the year is $25,000, which has been fully paid by the taxpayer. The tax payments were made using the credit card ending in Diners Club / Carte Blanche
+Marcus Gray
+30103603531274 12/34
+CVC: 426
+ and were processed through the IRS online payment portal. Please note that this tax statement is generated in accordance with the income tax laws applicable in the United States.
+
+    For any queries or further clarifications, you may contact Kristin Hahn at gregory87@example.net or +91 7391250424. Additional documents supporting the tax filings can be requested by visiting http://moreno.com/.
+
+    This document is confidential and should be handled in accordance with data protection regulations to prevent unauthorized access to sensitive information.
+    ","[(60, 72, 'name'), (1181, 1193, 'name'), (867, 937, 'credit_card'), (1197, 1218, 'email'), (1315, 1333, 'url'), (1222, 1236, 'phone'), (136, 178, 'address'), (360, 370, 'company'), (585, 595, 'company'), (111, 122, 'ssn')]"
+Christopher Chan,"Maestro
+Brittany Sanchez
+577550609637 07/33
+CVV: 967
+",patrick07@example.org,https://mendoza-garrett.com/,+748 3386980794,"672 Anna Rue Apt. 171
+Kristenfurt, MI 63716","Moore, Hernandez and Evans",448-96-3764,"Subject: Annual Tax Filing Confirmation for Fiscal Year 2023
+
+    Dear Christopher Chan,
+
+    We are pleased to inform you that your tax return for the fiscal year ending March 31, 2023, has been successfully filed and processed by Moore, Hernandez and Evans The filing was completed using your Social Security Number (SSN) 448-96-3764, and the confirmation number is associated with the TIN 448-96-3764 registered under Moore, Hernandez and Evans
+
+    Your gross income for the year was reported as $150,000, which includes:
+
+    - Employment Income from Moore, Hernandez and Evans: $120,000
+    - Capital Gains: $20,000
+    - Interest and Dividends: $10,000
+
+    The total tax due for the fiscal year was calculated at $30,000 This amount has been paid in full through a payment transaction completed on March 28, 2024, using the credit card ending in Maestro
+Brittany Sanchez
+577550609637 07/33
+CVV: 967
+. Your tax records indicate that you are eligible for a tax refund of $2,000, which will be credited to your bank account on file.
+
+    Please ensure that all records related to this tax filing, including the payment receipt, are stored securely. Should you require any further assistance or have questions about your tax return, please do not hesitate to contact our customer service department at patrick07@example.org or by calling +748 3386980794. You may also visit our website https://mendoza-garrett.com/ for more information.
+
+    This statement is intended for the use of Christopher Chan and contains sensitive information that must be kept confidential. Any unauthorized use, dissemination, or copying of this document is strictly prohibited.
+    ","[(71, 87, 'name'), (1488, 1504, 'name'), (854, 907, 'credit_card'), (1306, 1327, 'email'), (1390, 1418, 'url'), (1342, 1357, 'phone'), (232, 258, 'company'), (421, 447, 'company'), (556, 582, 'company'), (324, 335, 'ssn'), (392, 403, 'ssn')]"
+Diana Davis,"Mastercard
+Scott Jones
+2281581572242613 05/26
+CVV: 522
+",laurie12@example.com,http://www.dean.com/,+298 1897819069,"931 Dudley Trail
+Pattersonport, AR 34087",Johnson-Roth,617-33-1989,"To: Diana Davis
+    SSN: 617-33-1989
+    TIN: 617-33-1989
+    Address: 931 Dudley Trail
+Pattersonport, AR 34087
+
+    Subject: Confirmation of Tax Filing for FY 2023
+
+    Dear Diana Davis,
+
+    Your tax filing for the fiscal year ending March 31, 2023, has been successfully processed The filing was conducted using your TIN 617-33-1989 registered under the IRS Your total income for the fiscal year was reported as $175,000, comprising the following sources:
+
+    1 Salary from Johnson-Roth: $140,000
+    2 Investment Income: $25,000
+    3 Other Earnings: $10,000
+
+    The total tax payable for this fiscal year was calculated at $35,000 The payment was made on March 25, 2024, using the credit card associated with the number ending in Mastercard
+Scott Jones
+2281581572242613 05/26
+CVV: 522
+ Please retain this statement as proof of payment and tax compliance
+
+    Should you need to amend any details or have inquiries, you can contact us at laurie12@example.com or by phone at +298 1897819069. Additional information and related services can be accessed through http://www.dean.com/.
+
+    Please note that this document contains confidential information, and unauthorized access or distribution is strictly prohibited. Keep this document in a secure location.
+    ","[(4, 15, 'name'), (175, 186, 'name'), (737, 792, 'credit_card'), (944, 964, 'email'), (1065, 1085, 'url'), (980, 995, 'phone'), (71, 111, 'address'), (478, 490, 'company'), (25, 36, 'ssn'), (46, 57, 'ssn'), (324, 335, 'ssn')]"
+William Cruz,"Maestro
+Ashley Bailey
+676378325762 03/32
+CVV: 017
+",shannon71@example.net,https://cole-nelson.net/,+872 0559593365,"1713 Courtney Knoll Suite 503
+New Robert, MH 94521","Carey, Clements and Lucero",793-06-0348,"During the audit of the financial statements for Carey, Clements and Lucero, it was observed that Mr. William Cruz, the Chief Financial Officer, approved the purchase of assets worth $500,000 on 1713 Courtney Knoll Suite 503
+New Robert, MH 94521. The payment was processed through the credit card ending in Maestro
+Ashley Bailey
+676378325762 03/32
+CVV: 017
+. Mr. William Cruz's Social Security Number (SSN) is 793-06-0348. For any clarifications, please reach out to Mr. William Cruz at shannon71@example.net or contact him directly at +872 0559593365. Further details can be accessed at https://cole-nelson.net/.","[(102, 114, 'name'), (363, 375, 'name'), (471, 483, 'name'), (307, 357, 'credit_card'), (487, 508, 'email'), (588, 612, 'url'), (536, 551, 'phone'), (195, 245, 'address'), (49, 75, 'company'), (410, 421, 'ssn')]"
+Seth Patterson,"VISA 16 digit
+Carl King
+4013283126557551 12/28
+CVC: 080
+",brandon09@example.com,https://wilson-atkins.com/,+24 8172005236,"3522 Carlos Wall
+Gonzaleston, WV 60046",Harding-Johnson,732-73-4059,"Customer Seth Patterson from Harding-Johnson, located at 3522 Carlos Wall
+Gonzaleston, WV 60046, has submitted feedback regarding the recent transaction involving their credit card VISA 16 digit
+Carl King
+4013283126557551 12/28
+CVC: 080
+ They can be reached at brandon09@examplecom or +24 8172005236 for further discussions. The customer's Social Security Number (SSN) on file is 732-73-4059. The feedback was originally submitted through our website at https://wilson-atkins.com/.","[(9, 23, 'name'), (181, 237, 'credit_card'), (454, 480, 'url'), (285, 299, 'phone'), (57, 95, 'address'), (29, 44, 'company'), (380, 391, 'ssn')]"
+Monica Yang,"JCB 15 digit
+Tara Richmond
+213174832128439 08/34
+CVC: 331
+",jessicahall@example.net,https://www.brown.info/,+134 3136833485,"70250 Meyer View Suite 631
+Michaelbury, GU 10563",Rodriguez-Moore,300-82-0822,"This is a confirmation that the payment for the invoice number INV-409876535422 from Rodriguez-Moore has been successfully processed. The payment was made using the credit card ending in JCB 15 digit
+Tara Richmond
+213174832128439 08/34
+CVC: 331
+ by Monica Yang. The billing address on file is 70250 Meyer View Suite 631
+Michaelbury, GU 10563. The Social Security Number (SSN) for Monica Yang is 300-82-0822. Should you have any inquiries, you may contact Monica Yang via email at jessicahall@example.net or call +134 3136833485. For more information, visit https://www.brown.info/","[(249, 260, 'name'), (380, 391, 'name'), (455, 466, 'name'), (187, 245, 'credit_card'), (480, 503, 'email'), (557, 580, 'url'), (512, 527, 'phone'), (293, 341, 'address'), (85, 100, 'company'), (395, 406, 'ssn')]"
+Makayla Montoya,"VISA 16 digit
+Christina Scott
+4948447728630005 04/33
+CVC: 623
+",wilsoncarly@example.org,http://www.stewart.com/,+157 6564517565,"94738 Graham Stravenue Apt. 071
+Lake Nancy, MI 47511","Dixon, Porter and Maynard",838-34-2216,"We regret to inform you that a security breach was detected on Dixon, Porter and Maynard's systems, which may have exposed your personal information, including your name (Makayla Montoya), email (wilsoncarly@example.org), phone number (+157 6564517565), and Social Security Number (SSN) (838-34-2216). The breach was traced back to unauthorized access from IP address 192.0.45. If you notice any suspicious activity on your credit card ending in VISA 16 digit
+Christina Scott
+4948447728630005 04/33
+CVC: 623
+, please contact us immediately. You can also check for updates on our security measures at http://www.stewart.com/. The compromised data was stored at our facility located at 94738 Graham Stravenue Apt. 071
+Lake Nancy, MI 47511.","[(171, 186, 'name'), (446, 508, 'credit_card'), (196, 219, 'email'), (600, 623, 'url'), (236, 251, 'phone'), (684, 736, 'address'), (63, 88, 'company'), (288, 299, 'ssn')]"
+John Blanchard,"Maestro
+Emily Mitchell
+060481615270 08/29
+CVV: 251
+",harrisjon@example.com,https://www.barnes.info/,+91 5170300129,"8033 Willis Route
+South Michaelberg, NC 52108",Griffin-Murray,399-07-5749,"Dear John Blanchard, thank you for creating a new account with Griffin-Murray Your registered email is harrisjon@examplecom, your contact number is +91 5170300129, and your Social Security Number (SSN) is 399-07-5749. The account was set up using the billing address 8033 Willis Route
+South Michaelberg, NC 52108, and the primary credit card linked to the account ends in Maestro
+Emily Mitchell
+060481615270 08/29
+CVV: 251
+. Please visit https://www.barnes.info/ to verify your account and update any personal details. If you need assistance, contact our support team","[(5, 19, 'name'), (372, 423, 'credit_card'), (438, 462, 'url'), (148, 162, 'phone'), (267, 312, 'address'), (63, 77, 'company'), (205, 216, 'ssn')]"
+James Ruiz,"VISA 16 digit
+Jacqueline Jones
+4543700703038498 06/32
+CVC: 550
+",meganvillarreal@example.org,https://www.murphy.info/,+24 0650026406,"051 Johnson Spur
+Aprilstad, SC 51270",Cruz Inc,600-75-0399,"This Service Contract between Cruz Inc and James Ruiz was entered at 051 Johnson Spur
+Aprilstad, SC 51270. The contract stipulates that all payments will be processed through the credit card provided by James Ruiz, ending in VISA 16 digit
+Jacqueline Jones
+4543700703038498 06/32
+CVC: 550
+. James Ruiz's Social Security Number (SSN) is 600-75-0399. For further reference, correspondence will be sent to meganvillarreal@example.org, and all communications will be conducted via +24 0650026406. The full contract details are available online at https://www.murphy.info/.","[(43, 53, 'name'), (203, 213, 'name'), (290, 300, 'name'), (225, 288, 'credit_card'), (402, 429, 'email'), (542, 566, 'url'), (476, 490, 'phone'), (69, 105, 'address'), (30, 38, 'company'), (335, 346, 'ssn')]"
+Rachel Jimenez,"American Express
+Joshua Ball
+376971494213307 05/29
+CID: 6272
+",nicole29@example.com,https://terrell-zimmerman.com/,+70 6104751306,"549 Andrew Walk
+Robinsonstad, WV 85525",Cole LLC,063-17-6208,"Dear Rachel Jimenez, we have received your loan application at Cole LLC, and it is currently under review. Your application, submitted on 23/09/2008, includes personal details such as your home address (549 Andrew Walk
+Robinsonstad, WV 85525), email (nicole29@example.com), contact number (+70 6104751306), and Social Security Number (SSN) (063-17-6208). The loan amount requested will be credited to your account associated with the credit card ending in American Express
+Joshua Ball
+376971494213307 05/29
+CID: 6272
+. Please check https://terrell-zimmerman.com/ for real-time updates on your application status.","[(5, 19, 'name'), (456, 517, 'credit_card'), (251, 271, 'email'), (532, 562, 'url'), (290, 304, 'phone'), (203, 241, 'address'), (63, 71, 'company'), (341, 352, 'ssn')]"
+Joseph Williams,"JCB 15 digit
+William Haynes
+213137927916471 04/28
+CVC: 737
+",nchen@example.net,http://hawkins.com/,+69 1826962325,"Unit 9881 Box 3425
+DPO AP 38228","Lee, Li and Perez",459-30-3770,"Insurance claim #CLM9076109877 has been initiated by Joseph Williams for Lee, Li and Perez. The claim, associated with the address Unit 9881 Box 3425
+DPO AP 38228, will be processed through the credit card ending in JCB 15 digit
+William Haynes
+213137927916471 04/28
+CVC: 737
+. Our claims department may reach out to you at +69 1826962325 or via email at nchen@example.net for additional information. Joseph Williams's Social Security Number (SSN) is 459-30-3770. Claim details are available online at http://hawkins.com/.","[(53, 68, 'name'), (400, 415, 'name'), (216, 275, 'credit_card'), (354, 371, 'email'), (501, 520, 'url'), (323, 337, 'phone'), (131, 162, 'address'), (73, 90, 'company'), (450, 461, 'ssn')]"
+Elaine Brock,"Mastercard
+Michael Freeman
+2720059939057882 06/35
+CVV: 421
+",livingstonwendy@example.org,http://www.anderson.info/,+187 5587640192,"3599 Martin Forks
+West Thomas, WV 90543",Elliott Group,270-63-5855,"We are pleased to welcome Elaine Brock to Elliott Group As part of the onboarding process, we have registered your personal details, including your residential address (3599 Martin Forks
+West Thomas, WV 90543), contact number (+187 5587640192), email (livingstonwendy@exampleorg), and Social Security Number (SSN) (270-63-5855) Your corporate credit card, ending in Mastercard
+Michael Freeman
+2720059939057882 06/35
+CVV: 421
+, will be issued within the next five business days For company policies and other relevant information, please visit http://www.anderson.info/.","[(26, 38, 'name'), (366, 425, 'credit_card'), (543, 568, 'url'), (227, 242, 'phone'), (169, 208, 'address'), (42, 55, 'company'), (315, 326, 'ssn')]"
+Eddie Dickson,"Maestro
+Sherri Ayers
+568272467461 12/31
+CVV: 796
+",umorrison@example.com,https://glenn.net/,+06 7032076479,"649 Tonya Road Suite 410
+East Tina, NY 52009","Baker, Baker and Lloyd",187-79-6673,"Dear Eddie Dickson, your subscription with Baker, Baker and Lloyd is up for renewal. The subscription associated with the email umorrison@example.com, phone number +06 7032076479, and billing address 649 Tonya Road Suite 410
+East Tina, NY 52009 will automatically renew using your credit card ending in Maestro
+Sherri Ayers
+568272467461 12/31
+CVV: 796
+. Your Social Security Number (SSN) on file is 187-79-6673. To manage your subscription or for more details, please visit https://glenn.net/. If you need to update your payment information, contact our support team.During the routine financial audit for Baker, Baker and Lloyd, it was discovered that Mr. Eddie Dickson, serving as the CFO, authorized the acquisition of assets totaling $500,000. The transaction occurred at 649 Tonya Road Suite 410
+East Tina, NY 52009 and was paid for using the credit card ending in Maestro
+Sherri Ayers
+568272467461 12/31
+CVV: 796
+. Mr. Eddie Dickson is identified by the Social Security Number (SSN) 187-79-6673. For additional details, Mr. Eddie Dickson can be contacted at umorrison@example.com or via phone at +06 7032076479. Further documentation can be found on our website at https://glenn.net/","[(5, 18, 'name'), (657, 670, 'name'), (925, 938, 'name'), (1030, 1043, 'name'), (303, 352, 'credit_card'), (870, 919, 'credit_card'), (128, 149, 'email'), (1064, 1085, 'email'), (474, 492, 'url'), (1171, 1189, 'url'), (164, 178, 'phone'), (1102, 1116, 'phone'), (200, 244, 'address'), (776, 820, 'address'), (43, 65, 'company'), (606, 628, 'company'), (399, 410, 'ssn'), (989, 1000, 'ssn')]"
+Mrs. Brenda Garza,"Discover
+Donald Murray
+6011319652818806 12/28
+CVC: 125
+",amorton@example.net,http://little.net/,+19 9844163806,"6966 Elizabeth Cliffs Suite 423
+Lake Williamchester, MD 91597",Fitzgerald Ltd,466-96-3231,"Customer feedback has been received from Mrs. Brenda Garza representing Fitzgerald Ltd, located at 6966 Elizabeth Cliffs Suite 423
+Lake Williamchester, MD 91597. The feedback pertains to a transaction processed through their credit card ending in Discover
+Donald Murray
+6011319652818806 12/28
+CVC: 125
+. You can reach out to Mrs. Brenda Garza for more information at amorton@example.net or +19 9844163806. The SSN associated with the customer's profile is 466-96-3231. The feedback submission was completed through our online portal at http://little.net/.","[(41, 58, 'name'), (325, 342, 'name'), (247, 302, 'credit_card'), (367, 386, 'email'), (536, 554, 'url'), (390, 404, 'phone'), (99, 160, 'address'), (72, 86, 'company'), (456, 467, 'ssn')]"
+Gail Allen,"JCB 15 digit
+Mario Walsh
+180088821374425 09/33
+CVC: 284
+",harperlaura@example.net,https://stevens.com/,+91 8957898934,"4068 Sandra Circles
+Larryshire, GA 86009",Mason-Johnson,882-47-3300,"We hereby confirm that the payment for invoice INV-12345 issued by Mason-Johnson has been successfully completed. The payment was facilitated by Gail Allen using the credit card ending in JCB 15 digit
+Mario Walsh
+180088821374425 09/33
+CVC: 284
+. The billing address linked to the payment is 4068 Sandra Circles
+Larryshire, GA 86009. The associated SSN for Gail Allen is 882-47-3300. For inquiries, please contact Gail Allen at harperlaura@example.net or by phone at +91 8957898934. Visit https://stevens.com/ for further details","[(145, 155, 'name'), (356, 366, 'name'), (413, 423, 'name'), (188, 244, 'credit_card'), (427, 450, 'email'), (488, 508, 'url'), (466, 480, 'phone'), (291, 331, 'address'), (67, 80, 'company'), (370, 381, 'ssn')]"
+Gloria Sherman,"JCB 16 digit
+Jennifer Clark
+3513650664403520 02/33
+CVC: 644
+",ysmith@example.net,http://gray.info/,+071 7371276757,"948 Craig Rest
+North Kristen, PA 29275","Williams, Ferguson and Nguyen",817-80-5436,"A security incident has been detected on the systems of Williams, Ferguson and Nguyen, potentially compromising your personal data, including your name (Gloria Sherman), email (ysmith@example.net), phone number (+071 7371276757), and SSN (817-80-5436). The breach was linked to an unauthorized access attempt traced to IP address. If you observe any suspicious activity on your credit card ending in JCB 16 digit
+Jennifer Clark
+3513650664403520 02/33
+CVC: 644
+, notify us immediately. Updates on the situation will be posted at http://gray.info/. The compromised data was stored at our facility located at 948 Craig Rest
+North Kristen, PA 29275","[(153, 167, 'name'), (400, 460, 'credit_card'), (177, 195, 'email'), (528, 545, 'url'), (212, 227, 'phone'), (606, 644, 'address'), (56, 85, 'company'), (239, 250, 'ssn')]"
+Kimberly Medina,"Maestro
+David Hunter
+503815039188 07/28
+CVV: 356
+",jamesbarnes@example.net,http://long.com/,+91 8241860230,"63718 Timothy Valleys
+Daviston, NE 17310","Gentry, Hancock and Schroeder",403-32-1078,"Dear Kimberly Medina, we are pleased to confirm the creation of your new account with Gentry, Hancock and Schroeder Your registered email address is jamesbarnes@examplenet, and your contact number is +91 8241860230. The account was set up using your billing address 63718 Timothy Valleys
+Daviston, NE 17310 and is linked to a credit card ending in Maestro
+David Hunter
+503815039188 07/28
+CVV: 356
+. Your Social Security Number (SSN) is 403-32-1078. Please visit http://long.com/ to verify your account and update any personal information. If you require assistance, our support team is available to help.","[(5, 20, 'name'), (348, 397, 'credit_card'), (462, 478, 'url'), (200, 214, 'phone'), (266, 306, 'address'), (86, 115, 'company'), (436, 447, 'ssn')]"
+Rachael Carroll,"VISA 16 digit
+James Simmons
+4555274256867617 03/28
+CVC: 063
+",mendezgeorge@example.org,https://www.robinson.net/,+97 6402639765,"1054 Calvin Heights Apt. 630
+Carpenterview, ID 84742",Davies Inc,602-90-3436,"This agreement between Davies Inc and Rachael Carroll was formalized at 1054 Calvin Heights Apt. 630
+Carpenterview, ID 84742. Under the terms of the contract, all payments will be processed via the credit card provided by Rachael Carroll, ending in VISA 16 digit
+James Simmons
+4555274256867617 03/28
+CVC: 063
+. Rachael Carroll's Social Security Number (SSN) is 602-90-3436. All correspondence will be directed to mendezgeorge@example.org, and further communication can be made via +97 6402639765. Full contract details are accessible online at https://www.robinson.net/","[(38, 53, 'name'), (222, 237, 'name'), (311, 326, 'name'), (249, 309, 'credit_card'), (413, 437, 'email'), (544, 569, 'url'), (481, 495, 'phone'), (72, 124, 'address'), (23, 33, 'company'), (361, 372, 'ssn')]"
+Gerald Russell,"Diners Club / Carte Blanche
+Angela Mora
+30464079332591 03/33
+CVC: 467
+",freemanchristopher@example.net,http://lawrence-johnson.org/,+91 6940603161,"793 Antonio Keys
+East Chad, LA 76550",Christensen PLC,890-57-9986,"Dear Gerald Russell, your recent loan application at Christensen PLC is currently under review The application, submitted on 09/12/2020, includes your home address (793 Antonio Keys
+East Chad, LA 76550), email (freemanchristopher@examplenet), phone number (+91 6940603161), and SSN (890-57-9986) The requested loan amount will be credited to the account linked to the credit card ending in Diners Club / Carte Blanche
+Angela Mora
+30464079332591 03/33
+CVC: 467
+. Check http://lawrence-johnson.org/ for real-time updates on your application status","[(5, 19, 'name'), (390, 460, 'credit_card'), (468, 496, 'url'), (257, 271, 'phone'), (165, 201, 'address'), (53, 68, 'company'), (283, 294, 'ssn')]"
+Nicole Hughes,"JCB 16 digit
+Cynthia Lowe
+3532568272863884 12/32
+CVC: 635
+",walter67@example.com,http://www.harris.com/,+44 7221715832,"4927 Ashley Extension
+Jimenezside, AZ 60526","Kelly, Mcgee and Williams",897-86-4618,"Insurance claim #CLM0098 has been initiated by Nicole Hughes with Kelly, Mcgee and Williams The claim, related to the address 4927 Ashley Extension
+Jimenezside, AZ 60526, will be processed using the credit card ending in JCB 16 digit
+Cynthia Lowe
+3532568272863884 12/32
+CVC: 635
+ Our claims department may contact you at +44 7221715832 or walter67@examplecom for further details The SSN associated with Nicole Hughes is 897-86-4618 Claim details can be accessed at http://wwwharriscom/","[(47, 60, 'name'), (403, 416, 'name'), (221, 279, 'credit_card'), (321, 335, 'phone'), (126, 169, 'address'), (66, 91, 'company'), (420, 431, 'ssn')]"
+Jordan Livingston,"Maestro
+Teresa Steele
+639060570384 12/27
+CVV: 246
+",mbeck@example.com,https://www.thomas-allen.com/,+91 9845309082,"985 Tammy Street
+Christinemouth, NM 23946",Murray PLC,283-72-1434,"We are excited to welcome Jordan Livingston to Murray PLC. As part of your onboarding, we have registered your personal details, including your home address (985 Tammy Street
+Christinemouth, NM 23946), contact number (+91 9845309082), email (mbeck@example.com), and SSN (283-72-1434). Your corporate credit card, ending in Maestro
+Teresa Steele
+639060570384 12/27
+CVV: 246
+, will be issued shortly. For more information on company policies, please visit https://www.thomas-allen.com/.","[(26, 43, 'name'), (323, 373, 'credit_card'), (242, 259, 'email'), (454, 483, 'url'), (218, 232, 'phone'), (158, 199, 'address'), (47, 57, 'company'), (271, 282, 'ssn')]"
+Gregory Murphy,"VISA 16 digit
+Christina Krause
+4202389136600363 10/30
+CVC: 460
+",geraldmcdaniel@example.org,http://www.baker.net/,+91 1077805050,"6131 Myers Turnpike
+Lisabury, CO 77489",Butler-Zamora,756-36-8584,"Dear Gregory Murphy, your subscription with Butler-Zamora is approaching its renewal date. The subscription linked to the email geraldmcdaniel@example.org, phone number +91 1077805050, and billing address 6131 Myers Turnpike
+Lisabury, CO 77489 will automatically renew using the credit card ending in VISA 16 digit
+Christina Krause
+4202389136600363 10/30
+CVC: 460
+. The SSN on file for this account is 756-36-8584. To manage your subscription or update payment details, visit http://www.baker.net/. If you need further assistance, please contact our support team.","[(5, 19, 'name'), (301, 364, 'credit_card'), (128, 154, 'email'), (476, 497, 'url'), (169, 183, 'phone'), (205, 243, 'address'), (44, 57, 'company'), (402, 413, 'ssn')]"
+Patrick Castillo,"VISA 16 digit
+Samantha Vargas
+4761877813496637 02/32
+CVC: 598
+",kennedybeverly@example.net,http://hall-schultz.org/,+68 0345855378,"4751 Jessica Ranch Suite 451
+South Danielleport, VT 92906",Shields-Booker,282-92-7078,"During the audit of the financial statements for Shields-Booker, it was observed that Mr Patrick Castillo, the Chief Financial Officer, approved the purchase of assets worth $500,000 on 4751 Jessica Ranch Suite 451
+South Danielleport, VT 92906 The payment was processed through the credit card ending in VISA 16 digit
+Samantha Vargas
+4761877813496637 02/32
+CVC: 598
+ Mr Patrick Castillo's Social Security Number (SSN) is 282-92-7078. For any clarifications, please reach out to Mr. Patrick Castillo at kennedybeverly@example.net or contact him directly at +68 0345855378. Further details can be accessed at http://hall-schultz.org/.","[(89, 105, 'name'), (370, 386, 'name'), (482, 498, 'name'), (304, 366, 'credit_card'), (502, 528, 'email'), (607, 631, 'url'), (556, 570, 'phone'), (186, 243, 'address'), (49, 63, 'company'), (421, 432, 'ssn')]"
+Hector Lee,"JCB 16 digit
+Sean Jackson
+3507813797311386 04/31
+CVC: 855
+",ericolson@example.org,http://www.smith.org/,+91 5892851746,"850 Kathryn Valley Apt. 920
+South Emilytown, PW 42064",Solomon LLC,731-99-5627,"Customer Hector Lee from Solomon LLC, located at 850 Kathryn Valley Apt. 920
+South Emilytown, PW 42064, has submitted feedback regarding the recent transaction involving their credit card JCB 16 digit
+Sean Jackson
+3507813797311386 04/31
+CVC: 855
+. They can be reached at ericolson@example.org or +91 5892851746 for further discussions. The customer's Social Security Number (SSN) on file is 731-99-5627. The feedback was originally submitted through our website at http://www.smith.org/.","[(9, 19, 'name'), (188, 246, 'credit_card'), (271, 292, 'email'), (465, 486, 'url'), (296, 310, 'phone'), (49, 102, 'address'), (25, 36, 'company'), (391, 402, 'ssn')]"
+Thomas Lewis,"American Express
+Alicia Martinez
+346718663929297 12/28
+CID: 8129
+",garciajonathan@example.net,https://www.wallace.biz/,+91 7431911434,"496 Smith Roads Apt. 557
+North Amanda, KS 03749","Chase, Armstrong and Wright",397-74-6244,"This is a confirmation that the payment for the invoice number INV-3066 from Chase, Armstrong and Wright has been successfully processed. The payment was made using the credit card ending in American Express
+Alicia Martinez
+346718663929297 12/28
+CID: 8129
+ by Thomas Lewis. The billing address on file is 496 Smith Roads Apt. 557
+North Amanda, KS 03749. The Social Security Number (SSN) for Thomas Lewis is 397-74-6244. Should you have any inquiries, you may contact Thomas Lewis via email at garciajonathan@example.net or call +91 7431911434. For more information, visit https://www.wallace.biz/.","[(260, 272, 'name'), (391, 403, 'name'), (467, 479, 'name'), (191, 256, 'credit_card'), (493, 519, 'email'), (572, 596, 'url'), (528, 542, 'phone'), (305, 352, 'address'), (77, 104, 'company'), (407, 418, 'ssn')]"
+Matthew Smith,"JCB 16 digit
+Rebecca Dickerson
+3508146781713146 03/27
+CVC: 333
+",mvargas@example.org,http://www.schroeder.info/,+894 7882641676,"7164 Miller Plaza Suite 505
+North Aarontown, VT 04941",Marshall Ltd,783-50-6287,"We regret to inform you that a security breach was detected on Marshall Ltd's systems, which may have exposed your personal information, including your name (Matthew Smith), email (mvargas@exampleorg), phone number (+894 7882641676), and Social Security Number (SSN) (783-50-6287) The breach was traced back to unauthorized access from IP address 190.22.99. If you notice any suspicious activity on your credit card ending in JCB 16 digit
+Rebecca Dickerson
+3508146781713146 03/27
+CVC: 333
+, please contact us immediately. You can also check for updates on our security measures at http://www.schroeder.info/. The compromised data was stored at our facility located at 7164 Miller Plaza Suite 505
+North Aarontown, VT 04941.","[(158, 171, 'name'), (426, 489, 'credit_card'), (581, 607, 'url'), (216, 231, 'phone'), (668, 721, 'address'), (63, 75, 'company'), (268, 279, 'ssn')]"
+Michael Rogers,"American Express
+Timothy Williamson
+373285463908802 03/33
+CID: 6201
+",narmstrong@example.org,http://evans-wells.net/,+06 6890226952,"9688 Jacqueline Path Apt. 290
+North Coreyborough, MN 87103","Johnson, Moore and Wagner",230-20-8631,"We have conducted a thorough review of the tax compliance practices followed by Johnson, Moore and Wagner for the fiscal year ending March 31, 2023. Our examination included a detailed analysis of corporate tax returns, GST filings, and withholding tax submissions across all divisions. The review focused on ensuring compliance with the latest amendments in tax laws and regulations.
+
+    Corporate Tax Overview
+    The corporate tax computation for Johnson, Moore and Wagner was cross-verified against the financial statements audited by our internal team. The tax liability was calculated considering various deductions under section 80C, 80D, and other relevant sections of the Income Tax Act. The total taxable income stood at INR 500 Crores, with an effective tax rate of 25%.
+
+    Key points include:
+
+    Depreciation Deductions: Claimed as per the Income Tax Act, aligned with the rates prescribed under Schedule II. The assets located at 9688 Jacqueline Path Apt. 290
+North Coreyborough, MN 87103 were correctly depreciated using the Written Down Value (WDV) method. The details of high-value assets have been corroborated with the asset register maintained at the corporate office.
+
+    Tax Credits: The company has utilized carry-forward losses from previous financial years to offset the current tax liability, reducing the net payable tax. The adjusted tax liability has been duly filed with the tax authorities.
+
+    Deductions: The deductions for contributions to the Employee Provident Fund (EPF) and Gratuity are in compliance with sections 80C and 80D. However, we noted a delay in the deposit of EPF contributions for some employees whose SSNs 230-20-8631 end with ‘4567’. This delay has been flagged, and a provision for potential interest and penalties has been recommended.
+
+    GST Compliance
+    The Goods and Services Tax (GST) compliance was reviewed in detail:
+
+    GST Payments: All GST payments were made on time except for minor discrepancies in the month of July. The shortfall of INR 2 Lakhs in GST payments for Johnson, Moore and Wagner’s manufacturing unit at 9688 Jacqueline Path Apt. 290
+North Coreyborough, MN 87103 was rectified in subsequent months, with interest computed at 18% p.a.
+
+    Input Tax Credit (ITC): ITC claims were verified against the purchase invoices. The ITC related to capital goods purchased by the Research & Development (R&D) division were adequately accounted for. However, it was observed that certain invoices, particularly from vendors identified by the URL http://evans-wells.net/, were not uploaded on the GST portal within the stipulated time, leading to an ITC reversal.
+
+    Reconciliation: A reconciliation of GSTR-3B with GSTR-2A was performed, revealing minor mismatches which have been communicated to the concerned department. The finance team has been instructed to follow up with vendors whose SSNs 230-20-8631 match records ending in '7890' to ensure timely filing.
+
+    Withholding Tax (TDS)
+    Withholding tax (TDS) was analyzed across various payments made during the year:
+
+    Salaries: TDS on salaries was deducted as per Section 192 of the Income Tax Act. Employee details, including SSNs 230-20-8631, were cross-checked with the HR records. A mismatch was found in the TDS calculations for employees whose SSNs end in ‘1234’ due to incorrect consideration of their investment declarations.
+
+    Professional Fees: TDS under Section 194J was reviewed, with a specific focus on payments exceeding INR 30,000. One such transaction involving a payment to Michael Rogers was identified where TDS was not deducted. The legal team has been notified, and a rectification process has been initiated.
+
+    Rent Payments: TDS on rent payments was calculated correctly, but it was observed that rent agreements for premises at 9688 Jacqueline Path Apt. 290
+North Coreyborough, MN 87103 lacked proper documentation. The agreements are currently being reviewed to ensure compliance.
+
+    Audit Recommendations
+    Based on our review, we recommend the following actions to mitigate tax risks:
+
+    Timely Payment of Taxes: Ensure that all taxes, including GST and TDS, are paid within the due dates to avoid interest and penalties. The finance team should regularly review the payment schedules, particularly for transactions involving large sums.
+
+    Documentation: Improve the documentation process, especially for transactions involving high-value assets and payments. Ensure that all contracts and agreements are updated and compliant with tax regulations.
+
+    Employee Training: Conduct training sessions for the finance and HR teams on the latest tax amendments and compliance requirements. Emphasize the importance of accurate TDS calculations and timely tax payments.
+
+    Automation of Processes: Consider implementing tax compliance software to automate GST reconciliation, TDS computation, and other tax-related processes. This will reduce manual errors and ensure adherence to compliance timelines.
+
+    Conclusion
+    We have attached a detailed report with the findings and recommendations. The finance team at Johnson, Moore and Wagner should review this report and initiate the necessary actions. For any queries or further clarifications, please contact Michael Rogers at narmstrong@example.org or +06 6890226952. All physical correspondence can be directed to our office at 9688 Jacqueline Path Apt. 290
+North Coreyborough, MN 87103.
+
+    This review reflects our commitment to ensuring that Johnson, Moore and Wagner remains compliant with all tax regulations. We appreciate your cooperation during the audit process and look forward to your prompt action on the recommendations.
+
+    ","[(3540, 3554, 'name'), (5248, 5262, 'name'), (5266, 5288, 'email'), (2525, 2548, 'url'), (5292, 5306, 'phone'), (948, 1006, 'address'), (2095, 2153, 'address'), (3804, 3862, 'address'), (5369, 5427, 'address'), (80, 105, 'company'), (451, 476, 'company'), (2045, 2070, 'company'), (5102, 5127, 'company'), (5487, 5512, 'company'), (1664, 1675, 'ssn'), (2878, 2889, 'ssn'), (3177, 3188, 'ssn')]"
+Robert Koch,"VISA 16 digit
+Sarah Davis
+4517583670508673 10/34
+CVC: 632
+",rebecca30@example.org,http://ashley.com/,+70 7134679869,"754 Phillip Alley
+Lake Jennifermouth, PR 84663","Miles, Jackson and Bush",218-52-8598,"Dear Robert Koch, your recent transaction with Miles, Jackson and Bush using credit card VISA 16 digit
+Sarah Davis
+4517583670508673 10/34
+CVC: 632
+ was successful Please contact us at +70 7134679869 if you have any questions.","[(5, 16, 'name'), (89, 147, 'credit_card'), (184, 198, 'phone'), (47, 70, 'company')]"
+Tina Mcdonald,"JCB 16 digit
+Joshua Day
+3571611459157431 01/26
+CVC: 133
+",walkerkathryn@example.com,http://www.skinner.com/,+91 8622959834,"5388 Luis Springs Suite 603
+Weissport, AZ 28960",Leblanc LLC,641-88-4664,"To The Members of Leblanc LLC,
+    Report on the audit of the Standalone Financial Statements
+    Key Audit Matters Auditors’ response to Key Audit Matters
+    Property, Plant & Equipment and Intangible Assets
+    There are areas where management judgement impacts the carrying value of property, plant and equipment, intangible assets and their respective depreciation/amortisation rates These include the decision to capitalize or expense costs; the annual asset life review; the timeliness of the capitalization of assets and the use of management assumptions and estimates for the determination or the measurement and recognition criteria for assets retired from active use Due to the materiality in the context of the Balance Sheet of the Company and the level of judgement and estimates required, we consider this to be an area of significance
+    We assessed the controls in place over the fixed asset cycle, evaluated the appropriateness of the capitalization process, performed tests of details on costs capitalized, the timeliness of the capitalization of the assets and the de-recognition criteria for assets retired from active use In performing these procedures, we reviewed the judgements made by management including the nature of underlying costs capitalized; determination of realizable value of the assets retired from active use; the appropriateness of asset lives applied in the calculation of depreciation/amortization; the useful lives of assets prescribed in Schedule II to the Act and the useful lives of certain assets as per the technical assessment of the management. We observed that the management has regularly reviewed the aforesaid judgements and there are no material changes.
+    Opinion
+    We have audited the accompanying standalone financial statements of Leblanc LLC, which comprise the Balance Sheet as at March 31, 2023, the Statement of Profit and Loss (including Other Comprehensive Income), the Statement of Changes in Equity and the Statement of Cash Flows for the year then ended and notes to the standalone financial statements including a summary of significant accounting policies and other explanatory information in which are incorporated the financial statements for the year ended on that date audited by the Branch Auditors of the Company’s one Branch, namely Research & Development (R&D) division situated at 5388 Luis Springs Suite 603
+Weissport, AZ 28960. In our opinion and to the best of our information and according to the explanations given to us, the aforesaid standalone financial statements give the information required by the Companies Act, 2013 (the “Act”) in the manner so required and give a true and fair view in conformity with Indian Accounting Standards specified under section 133 of the Act read with the Companies (Indian Accounting Standards) Rules 2015, as amended and other accounting principles generally accepted in India, of the state of affairs of the Company as at March 31, 2023, and total comprehensive income (comprising of profit and other comprehensive income), changes in equity and its cash flows for the year ended on that date.
+    Basis for opinion
+    We conducted our audit of the standalone financial statements in accordance with the Standards on Auditing (SAs) specified under section 143(10) of the Act. Our responsibilities under those Standards are further described in the Auditors’ Responsibilities for the Audit of the standalone financial statements section of our report. We are independent of the Company in accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India (“ICAI”), together with the ethical requirements that are relevant to our audit of the standalone financial statements under the provisions of the Act and ""the Rules"" thereunder, and we have fulfilled our other ethical responsibilities in accordance with these requirements and the ICAI’s Code of Ethics. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion on the standalone financial statements.
+    Key audit matters
+    Key audit matters are those matters that, in our professional judgment, were of most significance in our audit of the standalone financial statements of the current period. These matters were addressed in the context of our audit of the standalone financial statements as a whole, and in forming our opinion thereon, and we do not provide a separate opinion on these matters. We have determined the matters described below to be the key audit matters to be communicated in our report.","[(2364, 2411, 'address'), (18, 29, 'company'), (1794, 1805, 'company')]"
+John Lee,"VISA 19 digit
+Michael Clark
+4477333736833502092 06/30
+CVC: 123
+",vmyers@example.com,https://www.schwartz.com/,+91 2148021325,"Unit 3788 Box 4604
+DPO AP 26280",Burke Inc,784-56-0148,"Following the annual compliance schedule, a thorough evaluation of the internal controls within Burke Inc was conducted. This document outlines the methodologies adopted, key findings, and recommendations for strengthening internal processes and ensuring regulatory compliance. The objective of this review was to assess the effectiveness of the existing controls and identify potential areas for enhancement.
+    The review process included both quantitative and qualitative assessments, leveraging advanced data analytics tools and direct observation techniques. The methodology encompassed:
+    Risk Assessment:
+    Identification and prioritization of risk areas within the financial and operational domains
+    Deployment of risk management frameworks to evaluate the potential impact and likelihood of identified risks
+    Control Testing:
+    Execution of control tests to verify the functionality and effectiveness of control measures
+    Analysis of control gaps and deficiencies in critical areas
+    Stakeholder Interviews:
+    Conducting interviews with key personnel to gather insights on control environments and operational challenges
+    Evaluation of the awareness and understanding of control policies among staff
+    Several critical findings emerged from the review, indicating areas that require immediate attention and corrective actions:
+    Financial Control Deficiencies:
+    Inconsistent application of accounting policies leading to discrepancies in financial reporting
+    Lack of adequate documentation for significant financial transactions
+    Operational Control Gaps:
+    Inefficiencies in the procurement process resulting in unauthorized purchases
+    Insufficient monitoring of inventory levels causing stock variances
+    Compliance Shortcomings:
+    Non-compliance with internal audit recommendations from previous assessments
+    Delays in regulatory filings and updates
+    To address the identified deficiencies and enhance the control environment, the following actions are recommended:
+    Financial Controls:
+    Standardization of accounting procedures across all departments
+    Complementation of a centralized documentation system for financial transactions
+    Operational Controls:
+    Revision of the procurement policy to include stricter approval processes
+    Regular inventory audits to ensure accuracy and accountability
+    Compliance Enhancements:
+    Establishment of a compliance oversight committee to monitor adherence to audit recommendations
+    Timely updating and submission of regulatory documents
+    The review highlights the necessity for continuous improvement in internal controls to mitigate risks and ensure compliance. The implementation of the recommended actions will significantly enhance the operational efficiency and financial integrity of Burke Inc
+    Attached to this document are detailed reports and evidence supporting the findings and recommendations. The Internal Compliance Unit is available for further discussions and clarifications
+    For any questions or clarifications regarding this document, please contact the Internal Compliance Unit at vmyers@example.com or +91 2148021325. Physical correspondence can be directed to Unit 3788 Box 4604
+DPO AP 26280. Please also include the last four digits of your SSN: 784-56-0148.
+    This document contains proprietary information of Burke Inc. Unauthorized use or disclosure of the contents is strictly prohibited. All related communications should be directed to authorized personnel only.
+    Please acknowledge receipt of this document by providing the last four digits of your VISA 19 digit
+Michael Clark
+4477333736833502092 06/30
+CVC: 123
+, your full name John Lee, and the associated https://www.schwartz.com/ to our secure email. This step is crucial for maintaining the security and confidentiality of our internal review process.","[(3700, 3708, 'name'), (3620, 3683, 'credit_card'), (3137, 3155, 'email'), (3729, 3754, 'url'), (3159, 3173, 'phone'), (3218, 3249, 'address'), (96, 105, 'company'), (2821, 2830, 'company'), (3372, 3381, 'company'), (3305, 3316, 'ssn')]"
